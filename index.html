@@ -278,6 +278,46 @@ input,select{font-family:inherit;font-size:1rem;padding:9px 12px;border-radius:9
 .link{text-align:center;padding:6px;border-radius:20px;border:3px solid #455a64;font-family:var(--disp);font-weight:900;font-size:1.1rem;color:#90a4ae}.link.on{background:#cfd8dc;color:#263238;border-color:#fff}.link.next{border-color:var(--gold);color:var(--gold);animation:pulse .6s infinite alternate}
 .bank-btn{width:100%;min-height:60px;border-radius:12px;border:0;background:linear-gradient(180deg,#ff5252,#b71c1c);color:#fff;font-family:var(--disp);font-weight:900;font-size:1.8rem;letter-spacing:3px;box-shadow:0 5px 0 #5a0000}.bank-btn:disabled{opacity:.35}
 .banked{text-align:center;margin:6px 0}.banked b{font-family:var(--disp);font-weight:900;font-size:1.6rem;color:var(--gold)}
+
+.learn{margin-top:10px;padding:10px 12px;border-radius:10px;font-size:.95rem;line-height:1.4;animation:qIn .3s both;cursor:pointer}
+.learn.ok{background:rgba(46,204,113,.14);border:1px solid #2ecc71}.learn.ko{background:rgba(255,183,3,.12);border:1px solid #ffb703}
+.learn small{display:block;opacity:.6;margin-top:4px;font-size:.75rem}
+/* Duels suivis */
+.advance{text-align:center;font-size:1.3rem;margin:8px 0;animation:pop .6s both}.advance b{color:var(--gold)}
+.bp.newwin{animation:newwin 1.6s ease-out both;box-shadow:inset 0 0 0 2px var(--gold),0 0 25px var(--gold)}
+@keyframes newwin{0%{transform:translateX(-120px) scale(.6);opacity:0;background:var(--gold)}60%{transform:translateX(8px) scale(1.08);opacity:1}100%{transform:none}}
+.bm.nextd{border:2px solid #ff6b35;box-shadow:0 0 18px rgba(255,107,53,.6);animation:pulse 1s infinite alternate}
+.dintro{position:relative;min-height:80vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;overflow:hidden}
+.di-flash{position:absolute;inset:0;background:radial-gradient(circle,rgba(255,120,0,.35),transparent 60%);animation:flashIn 1.2s ease-out both;pointer-events:none}
+@keyframes flashIn{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:none}}
+.di-k{font-family:var(--disp);font-weight:900;font-size:clamp(1.6rem,4vw,3rem);letter-spacing:4px;color:var(--gold);opacity:0;transform:translateY(-40px);transition:all .7s}
+.di-duo{display:flex;align-items:center;gap:30px}
+.di-a,.di-b,.di-vs,.di-sub,.di-go{opacity:0;transition:all .8s cubic-bezier(.2,1.5,.4,1)}
+.di-a{transform:translateX(-300px) rotate(-8deg)}.di-b{transform:translateX(300px) rotate(8deg)}
+.di-vs{transform:scale(5) rotate(20deg)}.di-vs span{display:inline-block;font-family:var(--disp);font-weight:900;font-size:6rem;color:#ff2a2a;text-shadow:0 0 35px #f00,0 0 70px #ff8c00;animation:vsPulse 1s infinite alternate}
+@keyframes vsPulse{to{transform:scale(1.15)}}
+.di-a.show,.di-b.show,.di-vs.show,.di-k.show,.di-sub.show,.di-go.show{opacity:1;transform:none}
+.di-a .trib-n,.di-b .trib-n{font-size:1.3rem;color:var(--gold);max-width:none}
+.di-ch{margin-top:6px;font-size:.95rem;opacity:.9}
+.roulette{display:none;flex-direction:column;align-items:center;gap:4px;background:var(--card);border:3px solid var(--gold2);border-radius:18px;padding:14px 30px;min-width:340px}
+.roulette.on{display:flex}.rl-e{font-size:4rem}.rl-n{font-size:1.4rem;font-weight:bold}.rl-t{background:var(--gold);color:#2a1600;border-radius:20px;padding:4px 14px;font-weight:bold}
+.roulette.land{animation:pop .5s;box-shadow:0 0 40px var(--gold)}
+.reveal{position:fixed;inset:62px 0 0 0;z-index:30;background:radial-gradient(circle,rgba(30,20,10,.95),rgba(5,4,8,.98));display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;transition:opacity .6s,transform .6s}
+.reveal.gone{opacity:0;transform:scale(1.3);pointer-events:none}
+.rv-k{font-family:var(--disp);font-weight:900;font-size:3rem;letter-spacing:6px;color:var(--gold);animation:slideUp .5s both}
+.rv-by{display:flex;flex-direction:column;align-items:center;font-size:1.3rem;animation:popIn .6s .3s both}
+.rv-e{font-size:7rem;animation:pop .8s .6s both}.rv-n{font-family:var(--disp);font-weight:900;font-size:3rem;animation:slideUp .6s .9s both}
+.rv-t{background:var(--gc);color:#1a1000;padding:6px 18px;border-radius:30px;font-weight:bold;animation:slideUp .6s 1.1s both}.rv-cd{font-family:var(--disp);font-weight:900;font-size:4rem;color:var(--gold)}
+.mwin{text-align:center;font-size:1.6rem;margin:8px auto;background:rgba(255,211,77,.15);border:2px solid var(--gold);border-radius:14px;padding:8px 20px;width:fit-content;animation:pop .6s both}.mwin b{color:var(--gold)}
+.ar-bar{width:240px;height:14px;background:rgba(255,255,255,.1);border-radius:8px;overflow:hidden;margin:4px 0}.ar-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#c07d10,#ffd34d);transition:width .6s}.ar-bar.lead i{background:linear-gradient(90deg,#2ecc71,#7CFC00);box-shadow:0 0 12px #7CFC00}
+.dwin{position:relative;min-height:80vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;overflow:hidden}
+.dw-k{position:relative;font-family:var(--disp);font-weight:900;font-size:clamp(3rem,10vw,8rem);letter-spacing:10px;background:linear-gradient(180deg,#fff6c9,#ffd34d,#c07d10);-webkit-background-clip:text;background-clip:text;color:transparent;animation:pop .8s both;filter:drop-shadow(0 0 30px rgba(255,170,0,.7))}
+.dw-main{position:relative;display:flex;align-items:center;gap:40px}
+.dw-w{animation:popIn 1s .4s both}.dw-w .av{filter:drop-shadow(0 0 40px var(--gold))}.dw-n{font-family:var(--disp);font-weight:900;font-size:2.4rem;color:var(--gold)}
+.dw-score{font-family:var(--disp);font-weight:900;font-size:4rem}
+.dw-l{opacity:.55;filter:grayscale(.8);animation:slideUp 1s .8s both}.dw-l small{display:block;font-size:.8rem}
+.dw-q{position:relative;font-size:1.5rem;animation:slideUp .6s 1.2s both}
+.mine-next{background:rgba(255,107,53,.15);border:1px solid #ff6b35;border-radius:10px;padding:8px 14px}
 </style></head><body>
 <div id="app"></div>
 <script>var supabase=(function(e){function t(e,t){var n={};for(var r in e)Object.prototype.hasOwnProperty.call(e,r)&&t.indexOf(r)<0&&(n[r]=e[r]);if(e!=null&&typeof Object.getOwnPropertySymbols==`function`)for(var i=0,r=Object.getOwnPropertySymbols(e);i<r.length;i++)t.indexOf(r[i])<0&&Object.prototype.propertyIsEnumerable.call(e,r[i])&&(n[r[i]]=e[r[i]]);return n}function n(e,t,n,r){function i(e){return e instanceof n?e:new n(function(t){t(e)})}return new(n||=Promise)(function(n,a){function o(e){try{c(r.next(e))}catch(e){a(e)}}function s(e){try{c(r.throw(e))}catch(e){a(e)}}function c(e){e.done?n(e.value):i(e.value).then(o,s)}c((r=r.apply(e,t||[])).next())})}let r=e=>e?(...t)=>e(...t):(...e)=>fetch(...e);var i=class extends Error{constructor(e,t=`FunctionsError`,n){super(e),this.name=t,this.context=n}toJSON(){return{name:this.name,message:this.message,context:this.context}}},a=class extends i{constructor(e){super(`Failed to send a request to the Edge Function`,`FunctionsFetchError`,e)}},o=class extends i{constructor(e){super(`Relay Error invoking the Edge Function`,`FunctionsRelayError`,e)}},s=class extends i{constructor(e){super(`Edge Function returned a non-2xx status code`,`FunctionsHttpError`,e)}},c;(function(e){e.Any=`any`,e.ApNortheast1=`ap-northeast-1`,e.ApNortheast2=`ap-northeast-2`,e.ApSouth1=`ap-south-1`,e.ApSoutheast1=`ap-southeast-1`,e.ApSoutheast2=`ap-southeast-2`,e.CaCentral1=`ca-central-1`,e.EuCentral1=`eu-central-1`,e.EuWest1=`eu-west-1`,e.EuWest2=`eu-west-2`,e.EuWest3=`eu-west-3`,e.SaEast1=`sa-east-1`,e.UsEast1=`us-east-1`,e.UsWest1=`us-west-1`,e.UsWest2=`us-west-2`})(c||={});var l=class{constructor(e,{headers:t={},customFetch:n,region:i=c.Any}={}){this.url=e,this.headers=t,this.region=i,this.fetch=r(n)}setAuth(e){this.headers.Authorization=`Bearer ${e}`}invoke(e){return n(this,arguments,void 0,function*(e,t={}){var n;let r,i,c;try{let{headers:n,method:l,body:u,signal:d,timeout:f}=t,p={},{region:m}=t;m||=this.region;let h=new URL(`${this.url}/${e}`);m&&m!==`any`&&(p[`x-region`]=m,h.searchParams.set(`forceFunctionRegion`,m));let g,ee=!!n&&Object.keys(n).some(e=>e.toLowerCase()===`content-type`);u&&!ee?typeof Blob<`u`&&u instanceof Blob||u instanceof ArrayBuffer?(p[`Content-Type`]=u.type||`application/octet-stream`,g=u):typeof u==`string`?(p[`Content-Type`]=`text/plain`,g=u):typeof FormData<`u`&&u instanceof FormData?g=u:(p[`Content-Type`]=`application/json`,g=JSON.stringify(u)):g=u&&typeof u!=`string`&&!(typeof Blob<`u`&&u instanceof Blob)&&!(u instanceof ArrayBuffer)&&!(typeof FormData<`u`&&u instanceof FormData)?JSON.stringify(u):u;let te=d;f&&(i=new AbortController,r=setTimeout(()=>i.abort(),f),d?(te=i.signal,c=()=>i.abort(),d.addEventListener(`abort`,c)):te=i.signal);let _=yield this.fetch(h.toString(),{method:l||`POST`,headers:Object.assign(Object.assign(Object.assign({},p),this.headers),n),body:g,signal:te}).catch(e=>{throw new a(e)}),ne=_.headers.get(`x-relay-error`);if(ne&&ne===`true`)throw new o(_);if(!_.ok)throw new s(_);let v=(_.headers.get(`Content-Type`)??`text/plain`).split(`;`)[0].trim().toLowerCase(),re;return re=v===`application/json`?yield _.json():v===`application/octet-stream`||v===`application/pdf`?yield _.blob():v===`text/event-stream`?_:v===`multipart/form-data`?yield _.formData():yield _.text(),{data:re,error:null,response:_}}catch(e){return{data:null,error:e,response:e instanceof s||e instanceof o?e.context:void 0}}finally{r&&clearTimeout(r),c&&((n=t.signal)==null||n.removeEventListener(`abort`,c))}})}},u=class extends Error{constructor(e){super(e.message),this.name=`PostgrestError`,this.details=e.details,this.hint=e.hint,this.code=e.code}toJSON(){return{name:this.name,message:this.message,details:this.details,hint:this.hint,code:this.code}}};let d=e=>Math.min(1e3*2**e,3e4),f=[520,503],p=[`GET`,`HEAD`,`OPTIONS`];function m(e){"@babel/helpers - typeof";return m=typeof Symbol==`function`&&typeof Symbol.iterator==`symbol`?function(e){return typeof e}:function(e){return e&&typeof Symbol==`function`&&e.constructor===Symbol&&e!==Symbol.prototype?`symbol`:typeof e},m(e)}function h(e,t){if(m(e)!=`object`||!e)return e;var n=e[Symbol.toPrimitive];if(n!==void 0){var r=n.call(e,t||`default`);if(m(r)!=`object`)return r;throw TypeError(`@@toPrimitive must return a primitive value.`)}return(t===`string`?String:Number)(e)}function g(e){var t=h(e,`string`);return m(t)==`symbol`?t:t+``}function ee(e,t,n){return(t=g(t))in e?Object.defineProperty(e,t,{value:n,enumerable:!0,configurable:!0,writable:!0}):e[t]=n,e}function te(e,t){var n=Object.keys(e);if(Object.getOwnPropertySymbols){var r=Object.getOwnPropertySymbols(e);t&&(r=r.filter(function(t){return Object.getOwnPropertyDescriptor(e,t).enumerable})),n.push.apply(n,r)}return n}function _(e){for(var t=1;t<arguments.length;t++){var n=arguments[t]==null?{}:arguments[t];t%2?te(Object(n),!0).forEach(function(t){ee(e,t,n[t])}):Object.getOwnPropertyDescriptors?Object.defineProperties(e,Object.getOwnPropertyDescriptors(n)):te(Object(n)).forEach(function(t){Object.defineProperty(e,t,Object.getOwnPropertyDescriptor(n,t))})}return e}function ne(e,t){return new Promise(n=>{if(t?.aborted){n();return}let r=setTimeout(()=>{t?.removeEventListener(`abort`,i),n()},e);function i(){clearTimeout(r),n()}t?.addEventListener(`abort`,i)})}function v(e,t,n,r){return!(!r||n>=3||!p.includes(e)||!f.includes(t))}async function re(e,t,n,r){let i=0;for(;;){let a=_({},n.headers);i>0&&(a[`X-Retry-Count`]=String(i));let o;try{o=await e(t,{method:n.method,headers:a,body:n.body,signal:n.signal})}catch(e){if(e?.name===`AbortError`||e?.code===`ABORT_ERR`||e?.name===`TimeoutError`&&n.signal?.aborted||!p.includes(n.method))throw e;if(r&&i<3){let e=d(i);i++,await ne(e,n.signal);continue}throw e}if(v(n.method,o.status,i,r)){let e=o.headers?.get(`Retry-After`)??null,t=e===null?d(i):Math.max(0,parseInt(e,10)||0)*1e3;await o.text(),i++,await ne(t,n.signal);continue}return o}}var ie=class{constructor(e){this.shouldThrowOnError=!1,this.retryEnabled=!0,this.method=e.method,this.url=e.url,this.headers=new Headers(e.headers),this.schema=e.schema,this.body=e.body,this.shouldThrowOnError=e.shouldThrowOnError??!1,this.signal=e.signal,this.isMaybeSingle=e.isMaybeSingle??!1,this.shouldStripNulls=e.shouldStripNulls??!1,this.urlLengthLimit=e.urlLengthLimit??8e3,this.retryEnabled=e.retry??!0,e.fetch?this.fetch=e.fetch:this.fetch=fetch}throwOnError(){return this.shouldThrowOnError=!0,this}stripNulls(){if(this.headers.get(`Accept`)===`text/csv`)throw Error(`stripNulls() cannot be used with csv()`);return this.shouldStripNulls=!0,this}setHeader(e,t){return this.headers=new Headers(this.headers),this.headers.set(e,t),this}retry(e){return this.retryEnabled=e,this}then(e,t){var n=this;if(this.schema===void 0||([`GET`,`HEAD`].includes(this.method)?this.headers.set(`Accept-Profile`,this.schema):this.headers.set(`Content-Profile`,this.schema)),this.method!==`GET`&&this.method!==`HEAD`&&this.headers.set(`Content-Type`,`application/json`),this.shouldStripNulls){let e=this.headers.get(`Accept`);e===`application/vnd.pgrst.object+json`?this.headers.set(`Accept`,`application/vnd.pgrst.object+json;nulls=stripped`):(!e||e===`application/json`)&&this.headers.set(`Accept`,`application/vnd.pgrst.array+json;nulls=stripped`)}let r=this.fetch,i=(async()=>{let e={};n.headers.forEach((t,n)=>{e[n]=t});let t=await re(r,n.url.toString(),{method:n.method,headers:e,body:JSON.stringify(n.body,(e,t)=>typeof t==`bigint`?t.toString():t),signal:n.signal},n.retryEnabled);return await n.processResponse(t)})();return this.shouldThrowOnError||(i=i.catch(e=>{let t=``,n=``,r=``,i=e?.cause;if(i){let n=i?.message??``,r=i?.code??``;t=`${e?.name??`FetchError`}: ${e?.message}`,t+=`\n\nCaused by: ${i?.name??`Error`}: ${n}`,r&&(t+=` (${r})`),i?.stack&&(t+=`\n${i.stack}`)}else t=e?.stack??``;let a=this.url.toString().length;return e?.name===`AbortError`||e?.code===`ABORT_ERR`?(r=``,n=`Request was aborted (timeout or manual cancellation)`,a>this.urlLengthLimit&&(n+=`. Note: Your request URL is ${a} characters, which may exceed server limits. If selecting many fields, consider using views. If filtering with large arrays (e.g., .in('id', [many IDs])), consider using an RPC function to pass values server-side.`)):(i?.name===`HeadersOverflowError`||i?.code===`UND_ERR_HEADERS_OVERFLOW`)&&(r=``,n=`HTTP headers exceeded server limits (typically 16KB)`,a>this.urlLengthLimit&&(n+=`. Your request URL is ${a} characters. If selecting many fields, consider using views. If filtering with large arrays (e.g., .in('id', [200+ IDs])), consider using an RPC function instead.`)),{success:!1,error:{message:`${e?.name??`FetchError`}: ${e?.message}`,details:t,hint:n,code:r},data:null,count:null,status:0,statusText:``}})),i.then(e,t)}async processResponse(e){var t=this;let n=null,r=null,i=null,a=e.status,o=e.statusText;if(e.ok){if(t.method!==`HEAD`){let i=await e.text();if(i!==``)if(t.headers.get(`Accept`)===`text/csv`)r=i;else if(t.headers.get(`Accept`)&&t.headers.get(`Accept`)?.includes(`application/vnd.pgrst.plan+text`))r=i;else try{r=JSON.parse(i)}catch{if(n={message:i},r=null,t.shouldThrowOnError)throw new u({message:i,details:``,hint:``,code:``})}}let s=t.headers.get(`Prefer`)?.match(/count=(exact|planned|estimated)/),c=e.headers.get(`content-range`)?.split(`/`);if(s&&c&&c.length>1&&(i=parseInt(c[1])),t.isMaybeSingle&&Array.isArray(r))if(r.length>1){if(n={code:`PGRST116`,details:`Results contain ${r.length} rows, application/vnd.pgrst.object+json requires 1 row`,hint:null,message:`JSON object requested, multiple (or no) rows returned`},r=null,i=null,a=406,o=`Not Acceptable`,t.shouldThrowOnError)throw new u(_(_({},n),{},{hint:n.hint??``}))}else r=r.length===1?r[0]:null}else{let i=await e.text();try{n=JSON.parse(i),Array.isArray(n)&&e.status===404&&(r=[],n=null,a=200,o=`OK`)}catch{e.status===404&&i===``?(a=204,o=`No Content`):n={message:i}}if(n&&t.shouldThrowOnError)throw new u(n)}return{success:n===null,error:n,data:r,count:i,status:a,statusText:o}}returns(){return this}overrideTypes(){return this}},ae=class extends ie{throwOnError(){return super.throwOnError()}select(e){let t=!1,n=(e??`*`).split(``).map(e=>/\s/.test(e)&&!t?``:(e===`"`&&(t=!t),e)).join(``);return this.url.searchParams.set(`select`,n),this.headers.append(`Prefer`,`return=representation`),this}order(e,{ascending:t=!0,nullsFirst:n,foreignTable:r,referencedTable:i=r}={}){let a=i?`${i}.order`:`order`,o=this.url.searchParams.get(a);return this.url.searchParams.set(a,`${o?`${o},`:``}${e}.${t?`asc`:`desc`}${n===void 0?``:n?`.nullsfirst`:`.nullslast`}`),this}limit(e,{foreignTable:t,referencedTable:n=t}={}){let r=n===void 0?`limit`:`${n}.limit`;return this.url.searchParams.set(r,`${e}`),this}range(e,t,{foreignTable:n,referencedTable:r=n}={}){let i=r===void 0?`offset`:`${r}.offset`,a=r===void 0?`limit`:`${r}.limit`;return this.url.searchParams.set(i,`${e}`),this.url.searchParams.set(a,`${t-e+1}`),this}abortSignal(e){return this.signal=e,this}single(){return this.headers.set(`Accept`,`application/vnd.pgrst.object+json`),this}maybeSingle(){return this.isMaybeSingle=!0,this}csv(){return this.headers.set(`Accept`,`text/csv`),this}geojson(){return this.headers.set(`Accept`,`application/geo+json`),this}explain({analyze:e=!1,verbose:t=!1,settings:n=!1,buffers:r=!1,wal:i=!1,format:a=`text`}={}){let o=[e?`analyze`:null,t?`verbose`:null,n?`settings`:null,r?`buffers`:null,i?`wal`:null].filter(Boolean).join(`|`),s=this.headers.get(`Accept`)??`application/json`;return this.headers.set(`Accept`,`application/vnd.pgrst.plan+${a}; for="${s}"; options=${o};`),this}rollback(){return this.headers.append(`Prefer`,`tx=rollback`),this}returns(){return this}maxAffected(e){return this.headers.append(`Prefer`,`handling=strict`),this.headers.append(`Prefer`,`max-affected=${e}`),this}};let oe=RegExp(`[,()]`);var se=class extends ae{throwOnError(){return super.throwOnError()}eq(e,t){return this.url.searchParams.append(e,`eq.${t}`),this}neq(e,t){return this.url.searchParams.append(e,`neq.${t}`),this}gt(e,t){return this.url.searchParams.append(e,`gt.${t}`),this}gte(e,t){return this.url.searchParams.append(e,`gte.${t}`),this}lt(e,t){return this.url.searchParams.append(e,`lt.${t}`),this}lte(e,t){return this.url.searchParams.append(e,`lte.${t}`),this}like(e,t){return this.url.searchParams.append(e,`like.${t}`),this}likeAllOf(e,t){return this.url.searchParams.append(e,`like(all).{${t.join(`,`)}}`),this}likeAnyOf(e,t){return this.url.searchParams.append(e,`like(any).{${t.join(`,`)}}`),this}ilike(e,t){return this.url.searchParams.append(e,`ilike.${t}`),this}ilikeAllOf(e,t){return this.url.searchParams.append(e,`ilike(all).{${t.join(`,`)}}`),this}ilikeAnyOf(e,t){return this.url.searchParams.append(e,`ilike(any).{${t.join(`,`)}}`),this}regexMatch(e,t){return this.url.searchParams.append(e,`match.${t}`),this}regexIMatch(e,t){return this.url.searchParams.append(e,`imatch.${t}`),this}is(e,t){return this.url.searchParams.append(e,`is.${t}`),this}isDistinct(e,t){return this.url.searchParams.append(e,`isdistinct.${t}`),this}in(e,t){let n=Array.from(new Set(t)).map(e=>typeof e==`string`&&oe.test(e)?`"${e}"`:`${e}`).join(`,`);return this.url.searchParams.append(e,`in.(${n})`),this}notIn(e,t){let n=Array.from(new Set(t)).map(e=>typeof e==`string`&&oe.test(e)?`"${e}"`:`${e}`).join(`,`);return this.url.searchParams.append(e,`not.in.(${n})`),this}contains(e,t){return typeof t==`string`?this.url.searchParams.append(e,`cs.${t}`):Array.isArray(t)?this.url.searchParams.append(e,`cs.{${t.join(`,`)}}`):this.url.searchParams.append(e,`cs.${JSON.stringify(t)}`),this}containedBy(e,t){return typeof t==`string`?this.url.searchParams.append(e,`cd.${t}`):Array.isArray(t)?this.url.searchParams.append(e,`cd.{${t.join(`,`)}}`):this.url.searchParams.append(e,`cd.${JSON.stringify(t)}`),this}rangeGt(e,t){return this.url.searchParams.append(e,`sr.${t}`),this}rangeGte(e,t){return this.url.searchParams.append(e,`nxl.${t}`),this}rangeLt(e,t){return this.url.searchParams.append(e,`sl.${t}`),this}rangeLte(e,t){return this.url.searchParams.append(e,`nxr.${t}`),this}rangeAdjacent(e,t){return this.url.searchParams.append(e,`adj.${t}`),this}overlaps(e,t){return typeof t==`string`?this.url.searchParams.append(e,`ov.${t}`):this.url.searchParams.append(e,`ov.{${t.join(`,`)}}`),this}textSearch(e,t,{config:n,type:r}={}){let i=``;r===`plain`?i=`pl`:r===`phrase`?i=`ph`:r===`websearch`&&(i=`w`);let a=n===void 0?``:`(${n})`;return this.url.searchParams.append(e,`${i}fts${a}.${t}`),this}match(e){return Object.entries(e).filter(([e,t])=>t!==void 0).forEach(([e,t])=>{this.url.searchParams.append(e,`eq.${t}`)}),this}not(e,t,n){return this.url.searchParams.append(e,`not.${t}.${n}`),this}or(e,{foreignTable:t,referencedTable:n=t}={}){let r=n?`${n}.or`:`or`;return this.url.searchParams.append(r,`(${e})`),this}filter(e,t,n){return this.url.searchParams.append(e,`${t}.${n}`),this}},ce=class{constructor(e,{headers:t={},schema:n,fetch:r,urlLengthLimit:i=8e3,retry:a}){this.url=e,this.headers=new Headers(t),this.schema=n,this.fetch=r,this.urlLengthLimit=i,this.retry=a}cloneRequestState(){return{url:new URL(this.url.toString()),headers:new Headers(this.headers)}}select(e,t){let{head:n=!1,count:r}=t??{},i=n?`HEAD`:`GET`,a=!1,o=(e??`*`).split(``).map(e=>/\s/.test(e)&&!a?``:(e===`"`&&(a=!a),e)).join(``),{url:s,headers:c}=this.cloneRequestState();return s.searchParams.set(`select`,o),r&&c.append(`Prefer`,`count=${r}`),new se({method:i,url:s,headers:c,schema:this.schema,fetch:this.fetch,urlLengthLimit:this.urlLengthLimit,retry:this.retry})}insert(e,{count:t,defaultToNull:n=!0}={}){let{url:r,headers:i}=this.cloneRequestState();if(t&&i.append(`Prefer`,`count=${t}`),n||i.append(`Prefer`,`missing=default`),Array.isArray(e)){let t=e.reduce((e,t)=>e.concat(Object.keys(t)),[]);if(t.length>0){let e=[...new Set(t)].map(e=>`"${e}"`);r.searchParams.set(`columns`,e.join(`,`))}}return new se({method:`POST`,url:r,headers:i,schema:this.schema,body:e,fetch:this.fetch??fetch,urlLengthLimit:this.urlLengthLimit,retry:this.retry})}upsert(e,{onConflict:t,ignoreDuplicates:n=!1,count:r,defaultToNull:i=!0}={}){let{url:a,headers:o}=this.cloneRequestState();if(o.append(`Prefer`,`resolution=${n?`ignore`:`merge`}-duplicates`),t!==void 0&&a.searchParams.set(`on_conflict`,t),r&&o.append(`Prefer`,`count=${r}`),i||o.append(`Prefer`,`missing=default`),Array.isArray(e)){let t=e.reduce((e,t)=>e.concat(Object.keys(t)),[]);if(t.length>0){let e=[...new Set(t)].map(e=>`"${e}"`);a.searchParams.set(`columns`,e.join(`,`))}}return new se({method:`POST`,url:a,headers:o,schema:this.schema,body:e,fetch:this.fetch??fetch,urlLengthLimit:this.urlLengthLimit,retry:this.retry})}update(e,{count:t}={}){let{url:n,headers:r}=this.cloneRequestState();return t&&r.append(`Prefer`,`count=${t}`),new se({method:`PATCH`,url:n,headers:r,schema:this.schema,body:e,fetch:this.fetch??fetch,urlLengthLimit:this.urlLengthLimit,retry:this.retry})}delete({count:e}={}){let{url:t,headers:n}=this.cloneRequestState();return e&&n.append(`Prefer`,`count=${e}`),new se({method:`DELETE`,url:t,headers:n,schema:this.schema,fetch:this.fetch??fetch,urlLengthLimit:this.urlLengthLimit,retry:this.retry})}};function le(e,t){try{let t=JSON.parse(e);if(t&&typeof t==`object`&&!Array.isArray(t))return new u({message:String(t.message??e),details:t.details??``,hint:t.hint??``,code:t.code??``})}catch{}return new u({message:e||t,details:``,hint:``,code:``})}function ue(e,t,n){let r=e;return{success:!1,error:new u({message:`${r?.name??`FetchError`}: ${r?.message}`,details:``,hint:``,code:``}),data:null,count:null,status:t,statusText:n}}function de(e,t){return t===void 0||t<=0?e:(n,r)=>{let i=new AbortController,a=setTimeout(()=>i.abort(),t),o=r?.signal;if(o){if(o.aborted)return clearTimeout(a),e(n,r);let t=()=>{clearTimeout(a),i.abort()};return o.addEventListener(`abort`,t,{once:!0}),e(n,_(_({},r),{},{signal:i.signal})).finally(()=>{clearTimeout(a),o.removeEventListener(`abort`,t)})}return e(n,_(_({},r),{},{signal:i.signal})).finally(()=>clearTimeout(a))}}var fe=class e{constructor(e,{headers:t={},schema:n,fetch:r,timeout:i,urlLengthLimit:a=8e3,retry:o,wrapFetch:s}={}){this.url=e,this.headers=new Headers(t),this.schemaName=n,this.urlLengthLimit=a,this.timeout=i,this.wrapFetch=s,this.baseFetch=r??globalThis.fetch,this.fetch=this.baseFetch?this.decorateFetch(this.baseFetch):void 0,this.retry=o}decorateFetch(e){return de(this.wrapFetch?this.wrapFetch(e):e,this.timeout)}from(e,t){if(!e||typeof e!=`string`||e.trim()===``)throw Error(`Invalid relation name: relation must be a non-empty string.`);return new ce(new URL(`${this.url}/${e}`),{headers:new Headers(this.headers),schema:this.schemaName,fetch:t?.fetch?this.decorateFetch(t.fetch):this.fetch,urlLengthLimit:t?.urlLengthLimit??this.urlLengthLimit,retry:t?.retry??this.retry})}schema(t){return new e(this.url,{headers:this.headers,schema:t,fetch:this.baseFetch,timeout:this.timeout,wrapFetch:this.wrapFetch,urlLengthLimit:this.urlLengthLimit,retry:this.retry})}async getOpenApiSpec(){var e=this;let t=new Headers(e.headers);t.set(`Accept`,`application/openapi+json`),e.schemaName&&t.set(`Accept-Profile`,e.schemaName);let n={};t.forEach((e,t)=>{n[t]=e});let r=e.fetch??globalThis.fetch,i;try{i=await re(r,`${e.url}/`,{method:`GET`,headers:n},e.retry??!0)}catch(e){return ue(e,0,``)}let a;try{a=await i.text()}catch(e){return ue(e,i.status,i.statusText)}if(i.ok)try{return{success:!0,error:null,data:JSON.parse(a),count:null,status:i.status,statusText:i.statusText}}catch{}return{success:!1,error:le(a,i.statusText),data:null,count:null,status:i.status,statusText:i.statusText}}rpc(e,t={},{head:n=!1,get:r=!1,count:i}={}){let a,o=new URL(`${this.url}/rpc/${e}`),s,c=e=>typeof e==`object`&&!!e&&(!Array.isArray(e)||e.some(c)),l=n&&Object.values(t).some(c);l?(a=`POST`,s=t):n||r?(a=n?`HEAD`:`GET`,Object.entries(t).filter(([e,t])=>t!==void 0).map(([e,t])=>[e,Array.isArray(t)?`{${t.join(`,`)}}`:`${t}`]).forEach(([e,t])=>{o.searchParams.append(e,t)})):(a=`POST`,s=t);let u=new Headers(this.headers);return l?u.set(`Prefer`,i?`count=${i},return=minimal`:`return=minimal`):i&&u.set(`Prefer`,`count=${i}`),new se({method:a,url:o,headers:u,schema:this.schemaName,body:s,fetch:this.fetch??fetch,urlLengthLimit:this.urlLengthLimit,retry:this.retry})}},pe=class{constructor(){}static detectEnvironment(){if(typeof WebSocket<`u`)return{type:`native`,wsConstructor:WebSocket};let e=globalThis;if(typeof globalThis<`u`&&e.WebSocket!==void 0)return{type:`native`,wsConstructor:e.WebSocket};let t=typeof global<`u`?global:void 0;if(t&&t.WebSocket!==void 0)return{type:`native`,wsConstructor:t.WebSocket};if(typeof globalThis<`u`&&e.WebSocketPair!==void 0&&globalThis.WebSocket===void 0)return{type:`cloudflare`,error:`Cloudflare Workers detected. WebSocket clients are not supported in Cloudflare Workers.`,workaround:`Use Cloudflare Workers WebSocket API for server-side WebSocket handling, or deploy to a different runtime.`};if(typeof globalThis<`u`&&e.EdgeRuntime||typeof navigator<`u`&&navigator.userAgent?.includes(`Vercel-Edge`))return{type:`unsupported`,error:`Edge runtime detected (Vercel Edge/Netlify Edge). WebSockets are not supported in edge functions.`,workaround:`Use serverless functions or a different deployment target for WebSocket functionality.`};let n=globalThis.process;if(n){let e=n.versions;if(e&&e.node)return{type:`unsupported`,error:`Node.js detected but native WebSocket not found.`,workaround:`Ensure you are running Node.js 22+ or provide a WebSocket implementation via the transport option.`}}return{type:`unsupported`,error:`Unknown JavaScript runtime without WebSocket support.`,workaround:`Ensure you're running in a supported environment (browser, Node.js, Deno) or provide a custom WebSocket implementation.`}}static getWebSocketConstructor(){let e=this.detectEnvironment();if(e.wsConstructor)return e.wsConstructor;let t=e.error||`WebSocket not supported in this environment.`;throw e.workaround&&(t+=`\n\nSuggested solution: ${e.workaround}`),Error(t)}static isWebSocketSupported(){try{return this.detectEnvironment().type===`native`}catch{return!1}}};let me=`1.0.0`,y={closed:`closed`,errored:`errored`,joined:`joined`,joining:`joining`,leaving:`leaving`},he={close:`phx_close`,error:`phx_error`,join:`phx_join`,reply:`phx_reply`,leave:`phx_leave`,access_token:`access_token`},ge={connecting:`connecting`,open:`open`,closing:`closing`,closed:`closed`};var _e=class e{constructor(t){this.HEADER_LENGTH=1,this.USER_BROADCAST_PUSH_META_LENGTH=6,this.KINDS={userBroadcastPush:3,userBroadcast:4},this.BINARY_ENCODING=0,this.JSON_ENCODING=1,this.BROADCAST_EVENT=`broadcast`,this.allowedMetadataKeys=e.DEFAULT_METADATA_KEYS,this.allowedMetadataKeys=t??e.DEFAULT_METADATA_KEYS}encode(e,t){if(e.event===this.BROADCAST_EVENT&&!(e.payload instanceof ArrayBuffer)&&typeof e.payload.event==`string`)return t(this._binaryEncodeUserBroadcastPush(e));let n=[e.join_ref,e.ref,e.topic,e.event,e.payload];return t(JSON.stringify(n))}_binaryEncodeUserBroadcastPush(e){return this._isArrayBuffer(e.payload?.payload)?this._encodeBinaryUserBroadcastPush(e):this._encodeJsonUserBroadcastPush(e)}_encodeBinaryUserBroadcastPush(e){let t=e.payload?.payload??new ArrayBuffer(0);return this._encodeUserBroadcastPush(e,this.BINARY_ENCODING,t)}_encodeJsonUserBroadcastPush(e){let t=e.payload?.payload??{},n=new TextEncoder().encode(JSON.stringify(t)).buffer;return this._encodeUserBroadcastPush(e,this.JSON_ENCODING,n)}_encodeUserBroadcastPush(e,t,n){let r=new TextEncoder,i=r.encode(e.topic),a=r.encode(e.ref??``),o=r.encode(e.join_ref??``),s=r.encode(e.payload.event),c=this.allowedMetadataKeys?this._pick(e.payload,this.allowedMetadataKeys):{},l=r.encode(Object.keys(c).length===0?``:JSON.stringify(c));if(o.length>255)throw Error(`joinRef length ${o.length} exceeds maximum of 255`);if(a.length>255)throw Error(`ref length ${a.length} exceeds maximum of 255`);if(i.length>255)throw Error(`topic length ${i.length} exceeds maximum of 255`);if(s.length>255)throw Error(`userEvent length ${s.length} exceeds maximum of 255`);if(l.length>255)throw Error(`metadata length ${l.length} exceeds maximum of 255`);let u=this.USER_BROADCAST_PUSH_META_LENGTH+o.length+a.length+i.length+s.length+l.length,d=new ArrayBuffer(this.HEADER_LENGTH+u),f=new DataView(d),p=new Uint8Array(d),m=0;f.setUint8(m++,this.KINDS.userBroadcastPush),f.setUint8(m++,o.length),f.setUint8(m++,a.length),f.setUint8(m++,i.length),f.setUint8(m++,s.length),f.setUint8(m++,l.length),f.setUint8(m++,t),p.set(o,m),m+=o.length,p.set(a,m),m+=a.length,p.set(i,m),m+=i.length,p.set(s,m),m+=s.length,p.set(l,m),m+=l.length;var h=new Uint8Array(d.byteLength+n.byteLength);return h.set(new Uint8Array(d),0),h.set(new Uint8Array(n),d.byteLength),h.buffer}decode(e,t){if(this._isArrayBuffer(e))return t(this._binaryDecode(e));if(typeof e==`string`){let[n,r,i,a,o]=JSON.parse(e);return t({join_ref:n,ref:r,topic:i,event:a,payload:o})}return t({})}_binaryDecode(e){let t=new DataView(e),n=t.getUint8(0),r=new TextDecoder;switch(n){case this.KINDS.userBroadcast:return this._decodeUserBroadcast(e,t,r)}}_decodeUserBroadcast(e,t,n){let r=t.getUint8(1),i=t.getUint8(2),a=t.getUint8(3),o=t.getUint8(4),s=this.HEADER_LENGTH+4,c=n.decode(e.slice(s,s+r));s+=r;let l=n.decode(e.slice(s,s+i));s+=i;let u=n.decode(e.slice(s,s+a));s+=a;let d=e.slice(s,e.byteLength),f=o===this.JSON_ENCODING?JSON.parse(n.decode(d)):d,p={type:this.BROADCAST_EVENT,event:l,payload:f};return a>0&&(p.meta=JSON.parse(u)),{join_ref:null,ref:null,topic:c,event:this.BROADCAST_EVENT,payload:p}}_isArrayBuffer(e){return e instanceof ArrayBuffer||e?.constructor?.name===`ArrayBuffer`}_pick(e,t){return!e||typeof e!=`object`?{}:Object.fromEntries(Object.entries(e).filter(([e])=>t.includes(e)))}};_e.DEFAULT_METADATA_KEYS=[`persist`];var ve=_e,b;(function(e){e.abstime=`abstime`,e.bool=`bool`,e.date=`date`,e.daterange=`daterange`,e.float4=`float4`,e.float8=`float8`,e.int2=`int2`,e.int4=`int4`,e.int4range=`int4range`,e.int8=`int8`,e.int8range=`int8range`,e.json=`json`,e.jsonb=`jsonb`,e.money=`money`,e.numeric=`numeric`,e.oid=`oid`,e.reltime=`reltime`,e.text=`text`,e.time=`time`,e.timestamp=`timestamp`,e.timestamptz=`timestamptz`,e.timetz=`timetz`,e.tsrange=`tsrange`,e.tstzrange=`tstzrange`})(b||={});let ye=(e,t,n={})=>{let r=n.skipTypes??[];return t?Object.keys(t).reduce((n,i)=>(n[i]=be(i,e,t,r),n),{}):{}},be=(e,t,n,r)=>{let i=t.find(t=>t.name===e)?.type,a=n[e];return i&&!r.includes(i)?xe(i,a):Se(a)},xe=(e,t)=>{if(e.charAt(0)===`_`)return Ee(t,e.slice(1,e.length));switch(e){case b.bool:return Ce(t);case b.float4:case b.float8:case b.int2:case b.int4:case b.int8:case b.numeric:case b.oid:return we(t);case b.json:case b.jsonb:return Te(t);case b.timestamp:return De(t);case b.abstime:case b.date:case b.daterange:case b.int4range:case b.int8range:case b.money:case b.reltime:case b.text:case b.time:case b.timestamptz:case b.timetz:case b.tsrange:case b.tstzrange:return Se(t);default:return Se(t)}},Se=e=>e,Ce=e=>{switch(e){case`t`:return!0;case`f`:return!1;default:return e}},we=e=>{if(typeof e==`string`){let t=parseFloat(e);if(!Number.isNaN(t))return t}return e},Te=e=>{if(typeof e==`string`)try{return JSON.parse(e)}catch{return e}return e},Ee=(e,t)=>{if(typeof e!=`string`)return e;let n=e.length-1,r=e[n];if(e[0]===`{`&&r===`}`){let r,i=e.slice(1,n);try{r=JSON.parse(`[`+i+`]`)}catch{r=i?i.split(`,`):[]}return r.map(e=>xe(t,e))}return e},De=e=>typeof e==`string`?e.replace(` `,`T`):e,Oe=e=>{let t=new URL(e);return t.protocol=t.protocol.replace(/^ws/i,`http`),t.pathname=t.pathname.replace(/\/+$/,``).replace(/\/socket\/websocket$/i,``).replace(/\/socket$/i,``).replace(/\/websocket$/i,``),t.pathname===``||t.pathname===`/`?t.pathname=`/api/broadcast`:t.pathname+=`/api/broadcast`,t.href};var ke=e=>typeof e==`function`?e:function(){return e},Ae=typeof self<`u`?self:null,x=typeof window<`u`?window:null,S=Ae||x||globalThis,je=`2.0.0`,Me=1e4,Ne=1e3,Pe=100,C={connecting:0,open:1,closing:2,closed:3},w={closed:`closed`,errored:`errored`,joined:`joined`,joining:`joining`,leaving:`leaving`},T={close:`phx_close`,error:`phx_error`,join:`phx_join`,reply:`phx_reply`,leave:`phx_leave`},Fe={longpoll:`longpoll`,websocket:`websocket`},Ie={complete:4},Le=`base64url.bearer.phx.`,Re=class{constructor(e,t,n,r){this.channel=e,this.event=t,this.payload=n||function(){return{}},this.receivedResp=null,this.timeout=r,this.timeoutTimer=null,this.recHooks=[],this.sent=!1,this.ref=void 0}resend(e){this.timeout=e,this.reset(),this.send()}send(){this.hasReceived(`timeout`)||(this.startTimeout(),this.sent=!0,this.channel.socket.push({topic:this.channel.topic,event:this.event,payload:this.payload(),ref:this.ref,join_ref:this.channel.joinRef()}))}receive(e,t){return this.hasReceived(e)&&t(this.receivedResp.response),this.recHooks.push({status:e,callback:t}),this}reset(){this.cancelRefEvent(),this.ref=null,this.refEvent=null,this.receivedResp=null,this.sent=!1}destroy(){this.cancelRefEvent(),this.cancelTimeout()}matchReceive({status:e,response:t,_ref:n}){this.recHooks.filter(t=>t.status===e).forEach(e=>e.callback(t))}cancelRefEvent(){this.refEvent&&this.channel.off(this.refEvent)}cancelTimeout(){clearTimeout(this.timeoutTimer),this.timeoutTimer=null}startTimeout(){this.timeoutTimer&&this.cancelTimeout(),this.ref=this.channel.socket.makeRef(),this.refEvent=this.channel.replyEventName(this.ref),this.channel.on(this.refEvent,e=>{this.cancelRefEvent(),this.cancelTimeout(),this.receivedResp=e,this.matchReceive(e)}),this.timeoutTimer=setTimeout(()=>{this.trigger(`timeout`,{})},this.timeout)}hasReceived(e){return this.receivedResp&&this.receivedResp.status===e}trigger(e,t){this.channel.trigger(this.refEvent,{status:e,response:t})}},ze=class{constructor(e,t){this.callback=e,this.timerCalc=t,this.timer=void 0,this.tries=0}reset(){this.tries=0,clearTimeout(this.timer)}scheduleTimeout(){clearTimeout(this.timer),this.timer=setTimeout(()=>{this.tries+=1,this.callback()},this.timerCalc(this.tries+1))}},Be=class{constructor(e,t,n){this.state=w.closed,this.topic=e,this.params=ke(t||{}),this.socket=n,this.bindings=[],this.bindingRef=0,this.timeout=this.socket.timeout,this.joinedOnce=!1,this.joinPush=new Re(this,T.join,this.params,this.timeout),this.pushBuffer=[],this.stateChangeRefs=[],this.rejoinTimer=new ze(()=>{this.socket.isConnected()&&this.rejoin()},this.socket.rejoinAfterMs),this.stateChangeRefs.push(this.socket.onError(()=>this.rejoinTimer.reset())),this.stateChangeRefs.push(this.socket.onOpen(()=>{this.rejoinTimer.reset(),this.isErrored()&&this.rejoin()})),this.joinPush.receive(`ok`,()=>{this.state=w.joined,this.rejoinTimer.reset(),this.pushBuffer.forEach(e=>e.send()),this.pushBuffer=[]}),this.joinPush.receive(`error`,e=>{this.state=w.errored,this.socket.hasLogger()&&this.socket.log(`channel`,`error ${this.topic}`,e),this.socket.isConnected()&&this.rejoinTimer.scheduleTimeout()}),this.onClose(()=>{this.rejoinTimer.reset(),this.socket.hasLogger()&&this.socket.log(`channel`,`close ${this.topic}`),this.state=w.closed,this.socket.remove(this)}),this.onError(e=>{this.socket.hasLogger()&&this.socket.log(`channel`,`error ${this.topic}`,e),this.isJoining()&&this.joinPush.reset(),this.state=w.errored,this.socket.isConnected()&&this.rejoinTimer.scheduleTimeout()}),this.joinPush.receive(`timeout`,()=>{this.socket.hasLogger()&&this.socket.log(`channel`,`timeout ${this.topic}`,this.joinPush.timeout),new Re(this,T.leave,ke({}),this.timeout).send(),this.state=w.errored,this.joinPush.reset(),this.socket.isConnected()&&this.rejoinTimer.scheduleTimeout()}),this.on(T.reply,(e,t)=>{this.trigger(this.replyEventName(t),e)})}join(e=this.timeout){if(this.joinedOnce)throw Error(`tried to join multiple times. 'join' can only be called a single time per channel instance`);return this.timeout=e,this.joinedOnce=!0,this.rejoin(),this.joinPush}teardown(){this.pushBuffer.forEach(e=>e.destroy()),this.pushBuffer=[],this.rejoinTimer.reset(),this.joinPush.destroy(),this.state=w.closed,this.bindings=[]}onClose(e){this.on(T.close,e)}onError(e){return this.on(T.error,t=>e(t))}on(e,t){let n=this.bindingRef++;return this.bindings.push({event:e,ref:n,callback:t}),n}off(e,t){this.bindings=this.bindings.filter(n=>!(n.event===e&&(t===void 0||t===n.ref)))}canPush(){return this.socket.isConnected()&&this.isJoined()}push(e,t,n=this.timeout){if(t||={},!this.joinedOnce)throw Error(`tried to push '${e}' to '${this.topic}' before joining. Use channel.join() before pushing events`);let r=new Re(this,e,function(){return t},n);return this.canPush()?r.send():(r.startTimeout(),this.pushBuffer.push(r)),r}leave(e=this.timeout){this.rejoinTimer.reset(),this.joinPush.cancelTimeout(),this.state=w.leaving;let t=()=>{this.socket.hasLogger()&&this.socket.log(`channel`,`leave ${this.topic}`),this.trigger(T.close,`leave`)},n=new Re(this,T.leave,ke({}),e);return n.receive(`ok`,()=>t()).receive(`timeout`,()=>t()),n.send(),this.canPush()||n.trigger(`ok`,{}),n}onMessage(e,t,n){return t}filterBindings(e,t,n){return!0}isMember(e,t,n,r){return this.topic===e?r&&r!==this.joinRef()?(this.socket.hasLogger()&&this.socket.log(`channel`,`dropping outdated message`,{topic:e,event:t,payload:n,joinRef:r}),!1):!0:!1}joinRef(){return this.joinPush.ref}rejoin(e=this.timeout){this.isLeaving()||(this.socket.leaveOpenTopic(this.topic),this.state=w.joining,this.joinPush.resend(e))}trigger(e,t,n,r){let i=this.onMessage(e,t,n,r);if(t&&!i)throw Error(`channel onMessage callbacks must return the payload, modified or unmodified`);let a=this.bindings.filter(r=>r.event===e&&this.filterBindings(r,t,n));for(let e=0;e<a.length;e++)a[e].callback(i,n,r||this.joinRef())}replyEventName(e){return`chan_reply_${e}`}isClosed(){return this.state===w.closed}isErrored(){return this.state===w.errored}isJoined(){return this.state===w.joined}isJoining(){return this.state===w.joining}isLeaving(){return this.state===w.leaving}},Ve=class{static request(e,t,n,r,i,a,o){if(S.XDomainRequest){let n=new S.XDomainRequest;return this.xdomainRequest(n,e,t,r,i,a,o)}else if(S.XMLHttpRequest){let s=new S.XMLHttpRequest;return this.xhrRequest(s,e,t,n,r,i,a,o)}else if(S.fetch&&S.AbortController)return this.fetchRequest(e,t,n,r,i,a,o);else throw Error(`No suitable XMLHttpRequest implementation found`)}static fetchRequest(e,t,n,r,i,a,o){let s={method:e,headers:n,body:r},c=null;return i&&(c=new AbortController,setTimeout(()=>c.abort(),i),s.signal=c.signal),S.fetch(t,s).then(e=>e.text()).then(e=>this.parseJSON(e)).then(e=>o&&o(e)).catch(e=>{e.name===`AbortError`&&a?a():o&&o(null)}),c}static xdomainRequest(e,t,n,r,i,a,o){return e.timeout=i,e.open(t,n),e.onload=()=>{let t=this.parseJSON(e.responseText);o&&o(t)},a&&(e.ontimeout=a),e.onprogress=()=>{},e.send(r),e}static xhrRequest(e,t,n,r,i,a,o,s){e.open(t,n,!0),e.timeout=a;for(let[t,n]of Object.entries(r))e.setRequestHeader(t,n);return e.onerror=()=>s&&s(null),e.onreadystatechange=()=>{e.readyState===Ie.complete&&s&&s(this.parseJSON(e.responseText))},o&&(e.ontimeout=o),e.send(i),e}static parseJSON(e){if(!e||e===``)return null;try{return JSON.parse(e)}catch{return console&&console.log(`failed to parse JSON response`,e),null}}static serialize(e,t){let n=[];for(var r in e){if(!Object.prototype.hasOwnProperty.call(e,r))continue;let i=t?`${t}[${r}]`:r,a=e[r];typeof a==`object`?n.push(this.serialize(a,i)):n.push(encodeURIComponent(i)+`=`+encodeURIComponent(a))}return n.join(`&`)}static appendParams(e,t){return Object.keys(t).length===0?e:`${e}${e.match(/\?/)?`&`:`?`}${this.serialize(t)}`}},He=e=>{let t=``,n=new Uint8Array(e),r=n.byteLength;for(let e=0;e<r;e++)t+=String.fromCharCode(n[e]);return btoa(t)},Ue=class{constructor(e,t){t&&t.length===2&&t[1].startsWith(Le)&&(this.authToken=atob(t[1].slice(Le.length))),this.endPoint=null,this.token=null,this.skipHeartbeat=!0,this.reqs=new Set,this.awaitingBatchAck=!1,this.currentBatch=null,this.currentBatchTimer=null,this.batchBuffer=[],this.onopen=function(){},this.onerror=function(){},this.onmessage=function(){},this.onclose=function(){},this.pollEndpoint=this.normalizeEndpoint(e),this.readyState=C.connecting,setTimeout(()=>this.poll(),0)}normalizeEndpoint(e){return e.replace(`ws://`,`http://`).replace(`wss://`,`https://`).replace(RegExp(`(.*)/`+Fe.websocket),`$1/`+Fe.longpoll)}endpointURL(){return Ve.appendParams(this.pollEndpoint,{token:this.token})}closeAndRetry(e,t,n){this.close(e,t,n),this.readyState=C.connecting}ontimeout(){this.onerror(`timeout`),this.closeAndRetry(1005,`timeout`,!1)}isActive(){return this.readyState===C.open||this.readyState===C.connecting}poll(){let e={Accept:`application/json`};this.authToken&&(e[`X-Phoenix-AuthToken`]=this.authToken),this.ajax(`GET`,e,null,()=>this.ontimeout(),e=>{if(e){var{status:t,token:n,messages:r}=e;if(t===410&&this.token!==null){this.onerror(410),this.closeAndRetry(3410,`session_gone`,!1);return}this.token=n}else t=0;switch(t){case 200:r.forEach(e=>{setTimeout(()=>this.onmessage({data:e}),0)}),this.poll();break;case 204:this.poll();break;case 410:this.readyState=C.open,this.onopen({}),this.poll();break;case 403:this.onerror(403),this.close(1008,`forbidden`,!1);break;case 0:case 500:this.onerror(500),this.closeAndRetry(1011,`internal server error`,500);break;default:throw Error(`unhandled poll status ${t}`)}})}send(e){typeof e!=`string`&&(e=He(e)),this.currentBatch?this.currentBatch.push(e):this.awaitingBatchAck?this.batchBuffer.push(e):(this.currentBatch=[e],this.currentBatchTimer=setTimeout(()=>{this.batchSend(this.currentBatch),this.currentBatch=null},0))}batchSend(e,t=0){this.awaitingBatchAck=!0;let n=t+Pe,r=e.slice(t,n);this.ajax(`POST`,{"Content-Type":`application/x-ndjson`},r.join(`
@@ -630,45 +670,63 @@ function qDef(r, theme){
 }
 function numQ(r, th){
   const R = (a,b,s=1) => Math.round((a + r()*(b-a))/s)*s;
-  const mk = (q, good, bads, unit, d=0) => {
+  const mk = (q, good, bads, unit, d=0, expl="") => {
     const f = v => fmt(v,d) + unit;
     const seen = new Set([f(good)]); const list = [f(good)];
     for(const b of bads){ const t = f(b); if(!seen.has(t) && isFinite(b)){ seen.add(t); list.push(t); } if(list.length === 4) break; }
     let k = 1; while(list.length < 4){ const t = f(good * (1 + 0.13*k*(k%2?1:-1))); if(!seen.has(t)){ seen.add(t); list.push(t); } k++; }
-    const opts = rShuffle(r, list); return {q, opts, a:opts.indexOf(f(good)), th, kind:"num", answer:f(good)};
+    const opts = rShuffle(r, list); return {q, opts, a:opts.indexOf(f(good)), th, kind:"num", answer:f(good), expl};
   };
+  const e = v => fmt(v), e1 = v => fmt(v,1), e2 = v => fmt(v,2);
   const gens = {
-    A1:[() => { const vd = R(200,900,10), t = R(-30,45,1) || 12, va = Math.round(vd*(1+t/100));
-              const tv = (va-vd)/vd*100; return mk(`Une valeur passe de ${fmt(vd)} € à ${fmt(va)} €. Quel est le taux de variation ?`, tv, [(va-vd)/va*100, va/vd*100, (va-vd)/10], " %", 1); },
-        () => { const t = R(-25,40,1) || 8; return mk(`Quel coefficient multiplicateur correspond à une évolution de ${t > 0 ? "+" : ""}${t} % ?`, 1+t/100, [t/100, 1-t/100, 1+t/10], "", 2); },
+    A1:[() => { const vd = R(200,900,10), t = R(-30,45,1) || 12, va = Math.round(vd*(1+t/100)); const tv = (va-vd)/vd*100;
+              return mk(`Une valeur passe de ${e(vd)} € à ${e(va)} €. Quel est le taux de variation ?`, tv, [(va-vd)/va*100, va/vd*100, (va-vd)/10], " %", 1,
+                `Taux de variation = (arrivée − départ) / départ × 100 = (${e(va)} − ${e(vd)}) / ${e(vd)} × 100 = ${e1(tv)} %. On divise toujours par la valeur de DÉPART.`); },
+        () => { const t = R(-25,40,1) || 8; return mk(`Quel coefficient multiplicateur correspond à une évolution de ${t > 0 ? "+" : ""}${t} % ?`, 1+t/100, [t/100, 1-t/100, 1+t/10], "", 2,
+                `CM = 1 + taux / 100 = 1 + (${t}) / 100 = ${e2(1+t/100)}. Un CM supérieur à 1 traduit une hausse, inférieur à 1 une baisse.`); },
         () => { const a = R(10,30,5), b = R(10,30,5), g = ((1+a/100)*(1-b/100)-1)*100;
-              return mk(`Un prix augmente de ${a} % puis baisse de ${b} %. Quelle est l'évolution globale ?`, g, [a-b, a+b, ((1+a/100)*(1+b/100)-1)*100], " %", 1); },
-        () => { const p1 = R(5,20,1), p2 = p1 + R(1,6,1); return mk(`Un taux passe de ${p1} % à ${p2} %. De combien a-t-il augmenté en points de pourcentage ?`, p2-p1, [(p2-p1)/p1*100, p2+p1, (p2-p1)*10], " pt", 0); }],
+              return mk(`Un prix augmente de ${a} % puis baisse de ${b} %. Quelle est l'évolution globale ?`, g, [a-b, a+b, ((1+a/100)*(1+b/100)-1)*100], " %", 1,
+                `On multiplie les coefficients : ${e2(1+a/100)} × ${e2(1-b/100)} = ${fmt((1+a/100)*(1-b/100),4)}, soit ${e1(g)} %. On n'additionne JAMAIS des taux successifs.`); },
+        () => { const p1 = R(5,20,1), p2 = p1 + R(1,6,1); return mk(`Un taux passe de ${p1} % à ${p2} %. De combien a-t-il augmenté en points de pourcentage ?`, p2-p1, [(p2-p1)/p1*100, p2+p1, (p2-p1)*10], " pt", 0,
+                `Écart entre deux pourcentages : ${p2} − ${p1} = ${p2-p1} points. Attention : en pourcentage, la hausse serait de ${e1((p2-p1)/p1*100)} %.`); }],
     A2:[() => { const ca = R(400,900,10)*1000, ci = Math.round(ca*R(35,65,1)/100/1000)*1000;
-              return mk(`CA : ${fmt(ca)} € · Consommations intermédiaires : ${fmt(ci)} €. Quelle est la valeur ajoutée ?`, ca-ci, [ca+ci, ci, (ca-ci)/2], " €"); },
+              return mk(`CA : ${e(ca)} € · Consommations intermédiaires : ${e(ci)} €. Quelle est la valeur ajoutée ?`, ca-ci, [ca+ci, ci, (ca-ci)/2], " €", 0,
+                `VA = production (ou CA) − consommations intermédiaires = ${e(ca)} − ${e(ci)} = ${e(ca-ci)} €. C'est la richesse réellement créée par l'entreprise.`); },
         () => { const ca = R(200,800,10)*1000, va = Math.round(ca*R(25,70,1)/100/1000)*1000;
-              return mk(`CA : ${fmt(ca)} € · VA : ${fmt(va)} €. Quel est le taux de valeur ajoutée ?`, va/ca*100, [ca/va*100, (ca-va)/ca*100, va/ca*10], " %", 1); },
+              return mk(`CA : ${e(ca)} € · VA : ${e(va)} €. Quel est le taux de valeur ajoutée ?`, va/ca*100, [ca/va*100, (ca-va)/ca*100, va/ca*10], " %", 1,
+                `Taux de VA = VA / CA × 100 = ${e(va)} / ${e(ca)} × 100 = ${e1(va/ca*100)} %. Plus il est élevé, plus l'entreprise est intégrée.`); },
         () => { const ca = R(50,200,5)*1000, cout = Math.round(ca*R(55,80,1)/100/100)*100, m = ca-cout;
-              return mk(`Ventes de marchandises : ${fmt(ca)} € · Coût d'achat des marchandises vendues : ${fmt(cout)} €. Quel est le taux de marge commerciale ?`, m/cout*100, [m/ca*100, cout/ca*100, ca/cout*100], " %", 1); }],
+              return mk(`Ventes de marchandises : ${e(ca)} € · Coût d'achat des marchandises vendues : ${e(cout)} €. Quel est le taux de marge commerciale ?`, m/cout*100, [m/ca*100, cout/ca*100, ca/cout*100], " %", 1,
+                `Marge = ${e(ca)} − ${e(cout)} = ${e(m)} €. Taux de marge = marge / COÛT D'ACHAT × 100 = ${e1(m/cout*100)} % (sur le prix de vente, ce serait le taux de marque).`); }],
     A3:[() => { const rs = R(300,900,10)*1000, es = Math.round(rs*R(50,90,1)/100/1000)*1000;
-              return mk(`Ressources stables : ${fmt(rs)} € · Emplois stables : ${fmt(es)} €. Quel est le FRNG ?`, rs-es, [es-rs, rs+es, es], " €"); },
+              return mk(`Ressources stables : ${e(rs)} € · Emplois stables : ${e(es)} €. Quel est le FRNG ?`, rs-es, [es-rs, rs+es, es], " €", 0,
+                `FRNG = ressources stables − emplois stables = ${e(rs)} − ${e(es)} = ${e(rs-es)} €. Positif : les ressources durables financent les investissements et il reste un surplus.`); },
         () => { const st = R(40,120,5)*1000, cr = R(60,200,5)*1000, de = R(50,150,5)*1000;
-              return mk(`Stocks : ${fmt(st)} € · Créances clients : ${fmt(cr)} € · Dettes d'exploitation : ${fmt(de)} €. Quel est le BFR ?`, st+cr-de, [st+cr+de, cr-de, de-st-cr], " €"); },
+              return mk(`Stocks : ${e(st)} € · Créances clients : ${e(cr)} € · Dettes d'exploitation : ${e(de)} €. Quel est le BFR ?`, st+cr-de, [st+cr+de, cr-de, de-st-cr], " €", 0,
+                `BFR = stocks + créances clients − dettes d'exploitation = ${e(st)} + ${e(cr)} − ${e(de)} = ${e(st+cr-de)} €. C'est le besoin né du décalage entre encaissements et décaissements.`); },
         () => { const fr = R(50,300,5)*1000, bfr = R(30,320,5)*1000;
-              return mk(`FRNG : ${fmt(fr)} € · BFR : ${fmt(bfr)} €. Quelle est la trésorerie nette ?`, fr-bfr, [bfr-fr, fr+bfr, fr], " €"); }],
+              return mk(`FRNG : ${e(fr)} € · BFR : ${e(bfr)} €. Quelle est la trésorerie nette ?`, fr-bfr, [bfr-fr, fr+bfr, fr], " €", 0,
+                `TN = FRNG − BFR = ${e(fr)} − ${e(bfr)} = ${e(fr-bfr)} €. ${fr-bfr >= 0 ? "Positive : le FRNG couvre le BFR." : "Négative : le FRNG ne couvre pas le BFR, l'entreprise dépend de concours bancaires."}`); }],
     A4:[() => { const d = R(20,80,1), i = R(5,40,1);
-              return mk(`Charges directes : ${d} € par unité · Charges indirectes réparties : ${i} € par unité. Quel est le coût complet unitaire ?`, d+i, [d-i, d, d*i/10], " €"); },
+              return mk(`Charges directes : ${d} € par unité · Charges indirectes réparties : ${i} € par unité. Quel est le coût complet unitaire ?`, d+i, [d-i, d, d*i/10], " €", 0,
+                `Coût complet = charges directes + charges indirectes réparties = ${d} + ${i} = ${d+i} €. Le coût complet intègre TOUTES les charges.`); },
         () => { const ca = R(100,400,5)*1000, cs = Math.round(ca*R(50,90,1)/100/1000)*1000;
-              return mk(`CA d'un produit : ${fmt(ca)} € · Coût spécifique : ${fmt(cs)} €. Quelle est la marge sur coût spécifique ?`, ca-cs, [cs, ca+cs, (ca-cs)/2], " €"); },
+              return mk(`CA d'un produit : ${e(ca)} € · Coût spécifique : ${e(cs)} €. Quelle est la marge sur coût spécifique ?`, ca-cs, [cs, ca+cs, (ca-cs)/2], " €", 0,
+                `Marge sur coût spécifique = CA − coût spécifique = ${e(ca)} − ${e(cs)} = ${e(ca-cs)} €. Elle sert à couvrir les charges communes : si elle est positive, on garde le produit.`); },
         () => { const cf = R(20,90,5)*1000, tm = R(20,50,5);
-              return mk(`Charges fixes : ${fmt(cf)} € · Taux de marge sur coût variable : ${tm} %. Quel est le seuil de rentabilité ?`, cf/(tm/100), [cf*tm/100, cf+tm*1000, cf/(1-tm/100)], " €"); }],
-    A5:[() => { const ht = R(20,300,1); return mk(`Prix de vente HT : ${fmt(ht)} € (TVA 20 %). Quel est le prix de vente TTC ?`, ht*1.2, [ht*1.02, ht/1.2, ht+20], " €", 2); },
+              return mk(`Charges fixes : ${e(cf)} € · Taux de marge sur coût variable : ${tm} %. Quel est le seuil de rentabilité ?`, cf/(tm/100), [cf*tm/100, cf+tm*1000, cf/(1-tm/100)], " €", 0,
+                `SR = charges fixes / taux de marge sur coût variable = ${e(cf)} / ${tm/100} = ${e(cf/(tm/100))} €. À ce CA, le résultat est nul.`); }],
+    A5:[() => { const ht = R(20,300,1); return mk(`Prix de vente HT : ${e(ht)} € (TVA 20 %). Quel est le prix de vente TTC ?`, ht*1.2, [ht*1.02, ht/1.2, ht+20], " €", 2,
+                `PV TTC = PV HT × 1,2 = ${e(ht)} × 1,2 = ${e2(ht*1.2)} €. Multiplier par 1,2 revient à ajouter 20 % de TVA.`); },
         () => { const ca = R(20,80,1), pv = ca + R(5,60,1), m = pv-ca;
-              return mk(`Coût d'achat HT : ${ca} € · Prix de vente HT : ${pv} €. Quel est le taux de marque ?`, m/pv*100, [m/ca*100, ca/pv*100, pv/ca*100], " %", 1); },
+              return mk(`Coût d'achat HT : ${ca} € · Prix de vente HT : ${pv} €. Quel est le taux de marque ?`, m/pv*100, [m/ca*100, ca/pv*100, pv/ca*100], " %", 1,
+                `Marge = ${pv} − ${ca} = ${m} €. Taux de marque = marge / PRIX DE VENTE HT × 100 = ${e1(m/pv*100)} %. (Taux de marge = marge / coût d'achat = ${e1(m/ca*100)} %.)`); },
         () => { const pc = R(30,150,1), m = R(5,40,1);
-              return mk(`Prix accepté par le marché : ${pc} € · Marge souhaitée : ${m} €. Quel est le coût cible ?`, pc-m, [pc+m, m, pc*m/100], " €"); },
+              return mk(`Prix accepté par le marché : ${pc} € · Marge souhaitée : ${m} €. Quel est le coût cible ?`, pc-m, [pc+m, m, pc*m/100], " €", 0,
+                `Coût cible = prix cible − marge souhaitée = ${pc} − ${m} = ${pc-m} €. On part du prix que le marché accepte, puis on maîtrise les coûts.`); },
         () => { const ca = R(10,60,1), ttc = Math.round(ca*R(15,30,1)/10*100)/100;
-              return mk(`Coût d'achat HT : ${fmt(ca)} € · Prix de vente TTC : ${fmt(ttc,2)} €. Quel est le coefficient multiplicateur ?`, ttc/ca, [ca/ttc, ttc/ca/1.2, ttc-ca], "", 2); }]
+              return mk(`Coût d'achat HT : ${e(ca)} € · Prix de vente TTC : ${e2(ttc)} €. Quel est le coefficient multiplicateur ?`, ttc/ca, [ca/ttc, ttc/ca/1.2, ttc-ca], "", 2,
+                `Coefficient multiplicateur = PV TTC / coût d'achat HT = ${e2(ttc)} / ${e(ca)} = ${e2(ttc/ca)}.`); }]
   };
   return rPick(r, gens[th])();
 }
@@ -692,7 +750,7 @@ function qIntrus(r, theme){
   const th = rPick(r, themeParts(theme)), other = rPick(r, parts.filter(k => k !== th).length ? parts.filter(k => k !== th) : Object.keys(THEMES).filter(k=>k!==th));
   const three = rShuffle(r, THEMES[th].notions).slice(0,3).map(n=>n[0]), odd = rPick(r, THEMES[other].notions)[0];
   const opts = rShuffle(r, three.concat([odd]));
-  return {q:"Trouve l'intrus : quelle notion n'appartient PAS à ce thème ?", sub:"« " + THEMES[th].title + " »", opts, a:opts.indexOf(odd), th, kind:"intrus", answer:odd};
+  return {q:"Trouve l'intrus : quelle notion n'appartient PAS à ce thème ?", sub:"« " + THEMES[th].title + " »", opts, a:opts.indexOf(odd), th, kind:"intrus", answer:odd, expl:`« ${odd} » relève de « ${THEMES[other].label} : ${THEMES[other].title} ». Les trois autres appartiennent à « ${THEMES[th].title} ».`};
 }
 function pickOrders(r, theme, n){ const parts = themeParts(theme); let pool = ORDERS.filter(o => parts.includes(o.th)); if(pool.length < n) pool = pool.concat(rShuffle(r, ORDERS.filter(o => !pool.includes(o)))); return rShuffle(r, pool.slice(0, Math.max(n, pool.length))).slice(0,n); }
 function pickCats(r, theme, n){ const parts = themeParts(theme); let pool = rShuffle(r, CATS.filter(c => parts.includes(c.th))); if(pool.length < n) pool = pool.concat(rShuffle(r, CATS.filter(c => !pool.includes(c)))); return pool.slice(0,n); }
@@ -745,6 +803,10 @@ motusWords = function(theme){
   const extra = MOTUS_EXTRA.filter(x => parts.includes(x[0])).map(x => ({w:x[1], name:x[2], def:x[3], th:x[0]}));
   const seen = new Set(); return _mw(theme).concat(extra).filter(x => x.w.length <= 13 && !seen.has(x.w) && seen.add(x.w));
 };
+
+/* Index des notions : pour expliquer une mauvaise réponse */
+const NOTION_INDEX = {};
+Object.values(THEMES).forEach(t => t.notions.forEach(n => { if(!NOTION_INDEX[n[0]]) NOTION_INDEX[n[0]] = {def:n[1], th:t.k}; }));
 
 /* ===================== OUTILS COMMUNS ===================== */
 const $ = id => document.getElementById(id);
@@ -933,6 +995,17 @@ function runGame(id, theme, seed, root, hooks){
   return {forceEnd:() => ctx.end("🛑 Fin de l'épreuve sifflée par la régie"), ctx};
 }
 
+/* Encart pédagogique après chaque réponse */
+function learnHTML(q, i, ok){
+  const chosen = i >= 0 ? q.opts[i] : null, good = q.opts[q.a];
+  if(q.kind === "num" || q.kind === "intrus") return `<b>${ok ? "✅ Exact !" : i < 0 ? "⏰ Temps écoulé." : "❌ Raté."}</b> 📘 ${esc(q.expl || "")}`;
+  if(q.kind === "def"){
+    if(ok) return `<b>✅ Exact : « ${esc(good)} »</b>`;
+    const d = chosen && NOTION_INDEX[chosen];
+    return `<b>✅ C'était « ${esc(good)} ».</b>` + (d ? `<br>📘 Et « ${esc(chosen)} », c'est : ${esc(d.def)}` : i < 0 ? " ⏰ Trop tard !" : "");
+  }
+  return ok ? "" : `<b>✅ C'était « ${esc(good)} ».</b>`;
+}
 /* Carte question QCM réutilisable */
 function mcqUI(ctx, box, q, o={}){
   const L = "ABCD";
@@ -950,7 +1023,12 @@ function mcqUI(ctx, box, q, o={}){
     btns.forEach((b,k) => { b.disabled = true; if(k === q.a && o.reveal !== false) b.classList.add("good"); else if(k === i) b.classList.add(ok ? "good" : "bad"); });
     if(i === -1) box.querySelector(".qcard").classList.add("timeout");
     (ok ? SFX.good : SFX.bad)();
-    setTimeout(() => { if(!ctx.ended) o.onDone(ok, ratio, i); }, o.delay ?? 950);
+    const learn = o.learn === false ? "" : learnHTML(q, i, ok), card = box.querySelector(".qcard");
+    if(learn) card.insertAdjacentHTML("beforeend", `<div class="learn ${ok ? "ok" : "ko"}">${learn}${ok ? "" : `<small>👆 Touche pour continuer</small>`}</div>`);
+    let gone = false;
+    const go = () => { if(gone) return; gone = true; clearTimeout(tmo); if(!ctx.ended) o.onDone(ok, ratio, i); };
+    const base = o.delay ?? 950, tmo = setTimeout(go, ok ? Math.max(base, learn && q.expl ? 1800 : base) : (learn ? Math.max(base, 3600) : base));
+    if(learn && !ok) setTimeout(() => { card.onclick = go; }, 400);
   };
   btns.forEach(b => b.onclick = () => finish(+b.dataset.i));
   if(o.time){ iv = setInterval(() => { if(ctx.ended){ clearInterval(iv); return; } const p = (performance.now()-t0)/(o.time*1000);
@@ -1046,7 +1124,11 @@ money(ctx){
       for(const i of shuffle(wrong)){ await wait(900); if(ctx.ended) return; SFX.drum(8); await wait(450);
         const t = $("tr"+i); t && t.classList.add("open"); if(bets[i]) beep(160,.4,"sawtooth",.06); }
       await wait(700); if(ctx.ended) return; $("tr"+q.a).classList.add("win"); SFX.good();
-      ctx.set(bets[q.a]*500); await wait(1700);
+      ctx.set(bets[q.a]*500);
+      const lost2 = [0,1,2,3].filter(i => i !== q.a && bets[i] && NOTION_INDEX[q.opts[i]]);
+      const lh = q.kind === "num" ? `📘 ${esc(q.expl)}` : `<b>✅ C'était « ${esc(q.opts[q.a])} ».</b>` + lost2.map(i => `<br>📘 « ${esc(q.opts[i])} » : ${esc(NOTION_INDEX[q.opts[i]].def)}`).join("");
+      ctx.body.querySelector(".money-act").insertAdjacentHTML("beforebegin", `<div class="learn ${bets[q.a] ? "ok" : "ko"}">${lh}</div>`);
+      await wait(lost2.length || q.kind === "num" ? 4200 : 2000);
       if(ctx.score <= 0){ SFX.sad(); return ctx.end("💸 Plus un sou… la partie s'arrête !"); }
       play();
     };
@@ -1643,6 +1725,213 @@ function vPodium(M){
     document.body.appendChild(ov); $("x").onclick = () => ov.remove(); };
 }
 
+/* ===================== DUELS UN PAR UN (suivi sur grand écran) ===================== */
+const isSolo = () => H.solo !== false;
+const activeDuel = () => H.duels[H.di >= 0 ? H.di : 0];
+const DUEL_DUR = 120;   // durée maximale d'une manche de duel (secondes)
+
+function render(full){
+  const sig = H.phase + "|" + H.evs.length + "|" + H.cm + "|" + (H.bracket ? H.bracket.rounds.length : 0) + "|" + H.di;
+  if(!full && sig === lastSig) return live();
+  lastSig = sig; const M = $("hMain"), P = H.phase, rn = roundNameOf(curRoundSize()), dn = H.duels.length > 1 && H.di >= 0 ? ` · duel ${H.di+1}/${H.duels.length}` : "";
+  $("hPhase").textContent = {lobby:"Inscription des tributs", champ_play:`Championnat · épreuve ${H.evs.length}/${H.nEv}`, champ_results:`Résultats · épreuve ${H.evs.length}/${H.nEv}`, standings:"Classement général",
+    bracket:"Tableau final", duel_choose:rn + " · choix des manches", duel_intro:rn + dn, duel_play:rn + dn + ` · manche ${H.cm+1}`, duel_results:rn + dn + ` · manche ${H.cm+1}`, duel_win:rn + dn + " · victoire",
+    final_intro:"La Grande Finale", podium:"Cérémonie de clôture"}[P] || "";
+  ({lobby:vLobby, champ_play:vChampPlay, champ_results:vChampResults, standings:vStandings, bracket:vBracket, duel_choose:vDuelChoose, duel_intro:vDuelIntro, duel_play:vDuelPlay,
+    duel_results:vDuelResults, duel_win:vDuelWin, final_intro:vFinalIntro, podium:vPodium}[P] || vLobby)(M);
+}
+function live(){
+  const P = H.phase;
+  if(P === "lobby" && $("lobbyGrid")) vLobby($("hMain"), true);
+  if(P === "champ_play") liveChamp();
+  if(P === "duel_choose") vDuelChoose($("hMain"), true);
+  if(P === "duel_intro" || P === "final_intro") liveIntro();
+  if(P === "duel_play") (H.final || isSolo()) ? liveFinal() : liveDuels();
+}
+function startRound(){
+  const pairs = H.bracket.rounds[H.bracket.rounds.length-1];
+  H.duels = pairs.map(([a,b]) => ({a, b, wins:[0,0], w:null, choice:{a:null, b:null}, ms:[], cur:null}));
+  H.cm = 0; H.final = pairs.length === 1; H.cheers = {a:0, b:0}; H.prog = {}; H.lastWin = null; H.di = H.final ? 0 : -1;
+  H.phase = H.final ? "final_intro" : isSolo() ? "bracket" : "duel_choose"; hsave(); render(true); publish(true);
+}
+function startDuel(i){ H.di = i; H.cm = 0; H.cheers = {a:0, b:0}; H.prog = {}; H.phase = "duel_intro"; hsave(); render(true); publish(true); }
+function startManche(m, forced){
+  const now = Date.now(), ri = H.bracket.rounds.length-1, solo = H.final || isSolo();
+  H.cm = m;
+  H.duels.forEach((d,i) => {
+    if(d.w || (solo && i !== H.di)){ if(solo && i !== H.di) d.cur = null; return; }
+    let g, th;
+    if(m === 0){ g = forced ? forced.game : rnd(GAME_IDS); th = forced ? forced.theme : rnd(THEME_GROUPS); }
+    else { const c = m === 1 ? d.choice.a : d.choice.b; g = c ? c.game : rnd(GAME_IDS); th = c ? c.theme : rnd(THEME_GROUPS); }
+    const dur = solo ? Math.min(GAMES[g].dur, DUEL_DUR) : GAMES[g].dur;
+    d.ms[m] = {game:g, theme:th, seed:Math.floor(Math.random()*1e9), key:`D${ri}-${i}-${m}`, startAt:now + 7000, endsAt:now + 7000 + dur*1000 + 2500, sa:null, sb:null, closed:false, w:null};
+    d.cur = m;
+  });
+  H.prog = {}; H.phase = "duel_play"; hsave(); render(true); publish(true);
+}
+function publish(force){
+  const now = Date.now(); if(!force && now - pubT < 700){ dirtyFlag = true; return; } pubT = now; dirtyFlag = false;
+  const solo = H.final || isSolo();
+  const S = {t:"state", id:"host", room:H.room, phase:H.phase, final:H.final, solo, di:H.di, champion:H.champion,
+    roster:Object.fromEntries(Object.entries(H.roster).map(([k,v]) => [k, {av:v.av, d:v.d}])), rank:standings(), round:roundNameOf(curRoundSize())};
+  const e = H.evs[H.evs.length-1];
+  if(e && (H.phase === "champ_play" || H.phase === "champ_results")) S.ev = {n:H.evs.length, game:e.game, theme:e.theme, seed:e.seed, key:e.key, remain:Math.max(0, e.endsAt - now), start:Math.max(0, e.startAt - now), subs:Object.keys(e.scores)};
+  if(H.duels.length) S.duels = H.duels.map((d,i) => { const c = d.cur != null ? d.ms[d.cur] : null;
+    return {a:d.a, b:d.b, wins:d.wins, w:d.w, active: solo ? i === H.di : true, ch:{a:!!d.choice.a, b:!!d.choice.b},
+      cur: c ? {m:d.cur, game:c.game, theme:c.theme, seed:c.seed, key:c.key, remain:Math.max(0, c.endsAt - now), start:Math.max(0, c.startAt - now), sa:c.sa, sb:c.sb, closed:!!c.closed, w:c.w} : null}; });
+  if(H.bracket) S.bracket = H.bracket.rounds;
+  NET.send(S);
+}
+/* Messages : les choix sont acceptés pour le duel actif (et pendant l'intro) */
+const _onHostMsg = onHostMsg;
+onHostMsg = function(m){
+  if(m && m.t === "choice"){
+    const solo = H.final || isSolo();
+    const d = solo ? activeDuel() : H.duels.find(x => !x.w && (x.a === m.id || x.b === m.id));
+    if(d && !d.w && (d.a === m.id || d.b === m.id) && GAMES[m.game] && (THEMES[m.theme] || GROUP_THEMES[m.theme])){ d.choice[d.a === m.id ? "a" : "b"] = {game:m.game, theme:m.theme}; live(); publish(); }
+    return;
+  }
+  _onHostMsg(m);
+};
+
+/* ----- Tableau avec progression animée ----- */
+function bracketHTML(){
+  if(!H.bracket) return "";
+  const R = H.bracket.rounds, total = R[0].length*2, nR = Math.log2(total), cr = R.length - 1;
+  let cols = "";
+  for(let r=0;r<nR;r++){
+    let pairs = R[r];
+    if(!pairs && r === cr + 1 && H.duels.length){ pairs = []; for(let k=0;k<H.duels.length;k+=2) pairs.push([H.duels[k].w, H.duels[k+1] ? H.duels[k+1].w : null, null]); }
+    if(!pairs) pairs = Array.from({length: total / Math.pow(2, r+1)}, () => [null,null,null]);
+    cols += `<div class="bcol"><div class="bcol-h">${roundNameOf(total/Math.pow(2,r))}</div>${pairs.map((p,i) => {
+      const live = r === cr && H.duels[i] ? H.duels[i] : null, w = p[2] || (live && live.w);
+      const next = live && !live.w && H.duels.findIndex(d => !d.w) === i;
+      const box = (id, k) => id ? `<div class="bp ${w ? (w === id ? "win" : "lose") : ""} ${r === cr + 1 && id === H.lastWin ? "newwin" : ""}">${avSVG(avOf(id),{size:26})}<span>${esc(shortName(id))}</span>${live ? `<b>${live.wins[k]}</b>` : ""}</div>` : `<div class="bp empty">?</div>`;
+      return `<div class="bm ${next ? "nextd" : ""}">${box(p[0],0)}${box(p[1],1)}</div>`; }).join("")}</div>`;
+  }
+  cols += `<div class="bcol champ"><div class="bcol-h">Champion</div><div class="bm">${H.champion ? `<div class="bp win">${avSVG(avOf(H.champion),{size:34, crown:true})}<span>${esc(shortName(H.champion))}</span></div>` : `<div class="bp empty">🏆</div>`}</div></div>`;
+  return `<div class="bracket">${cols}</div>`;
+}
+function vBracket(M){
+  const pend = H.duels.findIndex(d => !d.w), rn = roundNameOf(curRoundSize());
+  let btn;
+  if(!H.duels.length) btn = `<button class="big-btn gold" id="bGo">⚔️ Lancer : ${rn}</button>`;
+  else if(pend >= 0){ const d = H.duels[pend]; btn = `<button class="big-btn gold" id="bGo">▶ Duel ${pend+1}/${H.duels.length} : ${esc(shortName(d.a))} vs ${esc(shortName(d.b))}</button>`; }
+  else btn = `<button class="big-btn gold" id="bGo">🏁 ${curRoundSize() === 4 ? "Place à la Grande Finale" : "Passer au tour suivant"}</button>`;
+  M.innerHTML = `<div class="brk"><h2 class="gold-title sm">Tableau à élimination directe</h2>${bracketHTML()}
+    ${H.lastWin ? `<div class="advance">🏅 <b>${esc(H.lastWin)}</b> avance dans le tableau !</div>` : ""}
+    <p class="hint">Chaque duel se joue en 3 manches : une épreuve tirée au hasard, puis l'épreuve et le thème choisis par chaque tribut.</p>
+    <div class="row-btns">${btn}</div></div>`;
+  $("bGo").onclick = () => { if(!H.duels.length) startRound(); else if(pend >= 0) startDuel(pend); else nextRound(); };
+  if(H.lastWin){ SFX.fanfare(); setTimeout(() => { const n = document.querySelector(".newwin"); n && n.scrollIntoView({behavior:"smooth", inline:"center", block:"nearest"}); }, 300); }
+  else SFX.horn();
+}
+/* ----- Présentation d'un duel ----- */
+function vDuelIntro(M){
+  const d = activeDuel(), rn = roundNameOf(curRoundSize()), sd = H.bracket.seeds;
+  M.innerHTML = `<div class="dintro"><div class="di-flash"></div>
+    <div class="di-k" id="diK">${esc(rn)} · Duel ${H.di+1} / ${H.duels.length}</div>
+    <div class="di-duo"><div class="di-a" id="diA">${tribute(d.a,{size:190, full:true, sub:`District ${dist(d.a)} · tête de série n°${sd[d.a]||"?"}`})}<div class="di-ch" id="chA"></div></div>
+      <div class="di-vs" id="diVs"><span>VS</span></div>
+      <div class="di-b" id="diB">${tribute(d.b,{size:190, full:true, sub:`District ${dist(d.b)} · tête de série n°${sd[d.b]||"?"}`})}<div class="di-ch" id="chB"></div></div></div>
+    <div class="di-sub" id="diS">Sur leur écran, les deux tributs choisissent l'épreuve et le thème de « leur » manche · le public soutient son favori depuis son appareil</div>
+    <div class="roulette" id="roul"></div>
+    <div class="row-btns di-go" id="diGo"><button class="big-btn gold" id="goM1">🎲 Manche 1 : tirage au sort de l'épreuve</button></div></div>`;
+  (async () => { SFX.drum(30); await wait(500); $("diK") && $("diK").classList.add("show"); await wait(700);
+    $("diA") && $("diA").classList.add("show"); SFX.horn(); await wait(900); $("diB") && $("diB").classList.add("show"); SFX.horn(); await wait(800);
+    $("diVs") && $("diVs").classList.add("show"); SFX.gong(); confetti("fx", 120); await wait(500); $("diS") && $("diS").classList.add("show"); $("diGo") && $("diGo").classList.add("show"); })();
+  $("goM1").onclick = () => spinManche1();
+  liveIntro();
+}
+function liveIntro(){
+  const d = activeDuel(); if(!d) return;
+  if($("chA")) $("chA").textContent = d.choice.a ? "✅ a choisi sa manche" : "⏳ choisit sa manche…";
+  if($("chB")) $("chB").textContent = d.choice.b ? "✅ a choisi sa manche" : "⏳ choisit sa manche…";
+}
+async function spinManche1(){
+  const r = $("roul"); if(!r) return startManche(0);
+  $("goM1").disabled = true; r.classList.add("on");
+  const g = rnd(GAME_IDS), th = rnd(THEME_GROUPS); let d = 55;
+  for(let i=0;i<26;i++){ const x = GAME_IDS[i % GAME_IDS.length]; r.innerHTML = `<span class="rl-e">${GAMES[x].e}</span><span class="rl-n">${esc(GAMES[x].name)}</span>`; SFX.tick(); await wait(d); d *= 1.09; }
+  r.innerHTML = `<span class="rl-e">${GAMES[g].e}</span><span class="rl-n">${esc(GAMES[g].name)}</span><span class="rl-t">${esc(themeLabel(th))}</span>`; r.classList.add("land"); SFX.fanfare();
+  await wait(1800); startManche(0, {game:g, theme:th});
+}
+/* ----- Arène (duel suivi ou finale) ----- */
+function vDuelPlay(M){ if(H.final || isSolo()) return vFinalArena(M);
+  M.innerHTML = `<div class="duels"><h2 class="gold-title sm">${roundNameOf(curRoundSize())} · Manche ${H.cm+1}</h2><div class="dgrid" id="dGrid"></div>
+    <div class="row-btns"><button class="big-btn ghost" id="stopD">🛑 Siffler la fin de la manche</button></div></div>`;
+  $("stopD").onclick = () => { if(confirm("Clore la manche pour tous les duels ?")) forceEndDuels(); }; SFX.drum(24); liveDuels(); }
+function liveDuels(){ if(H.final || isSolo()) return liveFinal(); const g = $("dGrid"); if(g) g.innerHTML = H.duels.map(duelCardHTML).join(""); }
+function mancheLabel(d, m){ return m === 0 ? "🎲 Manche tirée au sort" : "Manche choisie par " + shortName(m === 1 ? d.a : d.b); }
+function vFinalArena(M, results){
+  const d = activeDuel(), mm = d.cur != null ? d.ms[d.cur] : null, G = mm ? GAMES[mm.game] : null;
+  const title = H.final ? "🔥 GRANDE FINALE 🔥" : `⚔️ ${roundNameOf(curRoundSize()).toUpperCase()} · DUEL ${H.di+1}/${H.duels.length}`;
+  const mw = results && mm ? (mm.w === "a" ? d.a : d.b) : null;
+  M.innerHTML = `<div class="arena" style="--gc:${G ? G.c : "#ffd34d"}"><div class="ar-h"><span>${title}</span>${G ? `<b>Manche ${H.cm+1} · ${G.e} ${esc(G.name)}</b><small>${esc(themeLabel(mm.theme))} · ${esc(mancheLabel(d, d.cur))}</small>` : ""}</div>
+    ${mm && !results ? `<div class="reveal" id="rev"><div class="rv-k">Manche ${H.cm+1}</div>${d.cur > 0 ? `<div class="rv-by">${avSVG(avOf(d.cur === 1 ? d.a : d.b),{size:90})}<span>Choix de ${esc(d.cur === 1 ? d.a : d.b)}</span></div>` : `<div class="rv-by">🎲 Tirée au sort</div>`}<div class="rv-e">${G.e}</div><div class="rv-n">${esc(G.name)}</div><div class="rv-t">${esc(themeLabel(mm.theme))}</div><div class="rv-cd" id="rvCd"></div></div>` : ""}
+    ${mw ? `<div class="mwin">🏅 Manche ${H.cm+1} remportée par <b>${esc(mw)}</b> !</div>` : ""}
+    <div class="ar-main"><div class="ar-side a"><div class="flame" id="flA"></div>${tribute(d.a,{size:170, full:true, cls: d.w ? (d.w === d.a ? "winner" : "loser") : ""})}<div class="ar-stars" id="stA"></div><div class="ar-score" id="scA">0</div><div class="ar-bar"><i id="pbA"></i></div><div class="ar-st" id="sA"></div></div>
+      <div class="ar-mid"><div class="ar-wins"><b id="wA">${d.wins[0]}</b><span>–</span><b id="wB">${d.wins[1]}</b></div><div class="ar-t" id="arT"></div><div class="cheer-l">📣 Flamme = soutien du public</div></div>
+      <div class="ar-side b"><div class="flame" id="flB"></div>${tribute(d.b,{size:170, full:true, cls: d.w ? (d.w === d.b ? "winner" : "loser") : ""})}<div class="ar-stars" id="stB"></div><div class="ar-score" id="scB">0</div><div class="ar-bar"><i id="pbB"></i></div><div class="ar-st" id="sB"></div></div></div>
+    <div class="row-btns">${results ? `<button class="big-btn gold" id="goN">${d.w ? (H.final ? "👑 Couronner le champion" : "🏆 Célébrer la victoire") : `⚔️ Manche ${H.cm+2} : ${H.cm === 0 ? "choix de " + esc(shortName(d.a)) : "la belle, choix de " + esc(shortName(d.b))}`}</button>` : `<button class="big-btn ghost" id="stopD">🛑 Siffler la fin de la manche</button>`}</div></div>`;
+  if(results){ SFX.fanfare(); confetti("fx"); $("goN").onclick = () => d.w ? (H.final ? nextRound() : (H.phase = "duel_win", render(true), publish(true))) : startManche(H.cm + 1); }
+  else { $("stopD").onclick = () => { if(confirm("Clore la manche ?")) forceEndDuels(); }; SFX.drum(30); }
+  liveFinal();
+}
+function liveFinal(){
+  const d = activeDuel(); if(!d || !$("scA")) return; const mm = d.cur != null ? d.ms[d.cur] : null, now = Date.now();
+  const sa = mm ? (mm.sa != null ? mm.sa : (H.prog[d.a] || 0)) : 0, sb = mm ? (mm.sb != null ? mm.sb : (H.prog[d.b] || 0)) : 0;
+  $("scA").textContent = fmt(sa); $("scB").textContent = fmt(sb);
+  const mx = Math.max(1, sa, sb); $("pbA").style.width = (sa/mx*100) + "%"; $("pbB").style.width = (sb/mx*100) + "%";
+  $("pbA").parentNode.classList.toggle("lead", sa > sb); $("pbB").parentNode.classList.toggle("lead", sb > sa);
+  $("stA").textContent = "⭐".repeat(d.wins[0]); $("stB").textContent = "⭐".repeat(d.wins[1]);
+  $("flA").style.height = (30 + Math.min(300, H.cheers.a)) + "px"; $("flB").style.height = (30 + Math.min(300, H.cheers.b)) + "px";
+  if(mm){ const pre = mm.startAt - now, left = Math.max(0, mm.endsAt - now), s = Math.ceil(left/1000);
+    const rv = $("rev"); if(rv){ if(pre > 0){ $("rvCd").textContent = Math.ceil(pre/1000); } else if(!rv.classList.contains("gone")){ rv.classList.add("gone"); SFX.gong(); } }
+    $("arT").textContent = mm.closed ? "Manche terminée" : pre > 0 ? "Départ dans " + Math.ceil(pre/1000) : "⏱ " + Math.floor(s/60) + ":" + String(s%60).padStart(2,"0");
+    $("sA").textContent = mm.closed ? (mm.w === "a" ? "🏅 Manche gagnée !" : "") : mm.sa != null ? "✅ Terminé" : "⚔️ En jeu";
+    $("sB").textContent = mm.closed ? (mm.w === "b" ? "🏅 Manche gagnée !" : "") : mm.sb != null ? "✅ Terminé" : "⚔️ En jeu"; }
+}
+function vDuelResults(M){
+  if(H.final || isSolo()) return vFinalArena(M, true);
+  const undecided = H.duels.some(d => !d.w);
+  M.innerHTML = `<div class="duels"><h2 class="gold-title sm">${roundNameOf(curRoundSize())} · résultats de la manche ${H.cm+1}</h2>
+    <div class="dgrid">${H.duels.map(duelCardHTML).join("")}</div>
+    <div class="row-btns">${undecided ? `<button class="big-btn gold" id="goN">⚔️ Manche ${H.cm+2}</button>` : `<button class="big-btn gold" id="goT">🏁 Tour suivant</button>`}</div></div>`;
+  SFX.fanfare();
+  if(undecided) $("goN").onclick = () => startManche(H.cm + 1); else $("goT").onclick = nextRound;
+}
+/* ----- Célébration de la victoire d'un duel ----- */
+function vDuelWin(M){
+  const d = activeDuel(), w = d.w, l = w === d.a ? d.b : d.a, ws = w === d.a ? d.wins[0] : d.wins[1], ls = w === d.a ? d.wins[1] : d.wins[0];
+  const nextName = roundNameOf(curRoundSize()/2);
+  M.innerHTML = `<div class="dwin"><div class="rays" style="--gc:#ffd34d"></div>
+    <div class="dw-k">VICTOIRE !</div>
+    <div class="dw-main"><div class="dw-w">${avSVG(avOf(w),{size:250})}<div class="dw-n">${esc(w)}</div></div>
+      <div class="dw-score">${ws} – ${ls}</div>
+      <div class="dw-l">${avSVG(avOf(l),{size:120})}<div>${esc(l)}</div><small>éliminé·e avec les honneurs</small></div></div>
+    <div class="dw-q">🎟️ Qualifié·e pour ${curRoundSize() === 4 ? "la Grande Finale" : "les " + nextName.toLowerCase()} !</div>
+    <div class="row-btns"><button class="big-btn gold" id="goB">📊 Voir l'avancée dans le tableau</button></div></div>`;
+  SFX.horn(); setTimeout(() => { fireworks("fx", 3500); SFX.fanfare(); }, 600);
+  $("goB").onclick = () => { H.lastWin = w; H.phase = "bracket"; H.di = -1; hsave(); render(true); publish(true); };
+}
+/* Menu : choix du mode de duel */
+const _hostMenu = hostMenu;
+hostMenu = function(){
+  _hostMenu();
+  const box = document.querySelector(".modal-in"); if(!box) return;
+  box.querySelector("label").insertAdjacentHTML("beforebegin", `<label>Duels <select id="mSolo"><option value="1" ${isSolo()?"selected":""}>Un par un, suivis sur grand écran</option><option value="0" ${!isSolo()?"selected":""}>Tous en même temps (plus rapide)</option></select></label>`);
+  $("mOk").addEventListener("click", () => { H.solo = $("mSolo") ? $("mSolo").value === "1" : true; hsave(); }, {capture:true});
+};
+function nextRound(){
+  const pairs = H.bracket.rounds[H.bracket.rounds.length-1];
+  pairs.forEach((p,i) => p[2] = H.duels[i].w);
+  const winners = pairs.map(p => p[2]);
+  if(winners.length === 1){ H.champion = winners[0]; H.phase = "podium"; hsave(); render(true); publish(true); return; }
+  const np = []; for(let i=0;i<winners.length;i+=2) np.push([winners[i], winners[i+1], null]);
+  H.bracket.rounds.push(np); H.duels = []; H.lastWin = null; startRound();
+}
+
 /* ===================== ÉCRAN JOUEUR ===================== */
 let P = null, S = null, runningKey = null, ctrl = null, pending = {}, practice = null, view = "", joinT = null, lastProg = 0, cheerN = {a:0, b:0};
 const PKEY = "stmgjeux-player";
@@ -1747,11 +2036,11 @@ function startGame(key, game, theme, seed, remain, start){
     clearInterval(iv); if(runningKey !== key) return;
     const maxMs = Math.max(15000, Math.min(G.dur*1000, remain - wait0 - 1500));
     ctrl = runGame(game, theme, seed, $("pMain"), {av:P.av, maxMs,
-      onProgress: sc => { if(S && S.final && inDuel && Date.now() - lastProg > 1200){ lastProg = Date.now(); NET.send({t:"prog", id:P.name, score:sc}); } },
+      onProgress: sc => { if(S && S.solo && inDuel && Date.now() - lastProg > 1200){ lastProg = Date.now(); NET.send({t:"prog", id:P.name, score:sc}); } },
       onEnd: (score, ms) => {
         P.done[key] = [score, ms]; psave();
         const msg = {t:"score", id:P.name, key, score, ms}; pending[key] = {msg, tries:0}; NET.send(msg);
-        if(S && S.final && inDuel) NET.send({t:"prog", id:P.name, score});
+        if(S && S.solo && inDuel) NET.send({t:"prog", id:P.name, score});
         setTimeout(() => { if(runningKey === key){ runningKey = null; ctrl = null; view = ""; S && onState(S); } }, 3200);
       }});
   }, wait0);
@@ -1819,6 +2108,49 @@ function showPractice(){
     }});
   };
 }
+
+/* ===================== JOUEUR : duels suivis un par un ===================== */
+const CHOOSE_PHASES = ["duel_choose","duel_intro","final_intro"];
+function myDuel(){ const L = (S && S.duels) || []; return L.find(d => d.active && (d.a === P.name || d.b === P.name)) || L.find(d => d.a === P.name || d.b === P.name); }
+function onState(m){
+  if(!m || m.t !== "state") return; S = m; if(m.room !== P.room) return;
+  if(runningKey){
+    let still = false;
+    if(runningKey[0] === "C") still = S.phase === "champ_play" && S.ev && S.ev.key === runningKey;
+    else { const d = myDuel(); still = !!(d && d.cur && d.cur.key === runningKey && !d.cur.closed); }
+    if(!still && ctrl) ctrl.forceEnd();
+    return;
+  }
+  if(S.phase === "champ_play" && S.ev && !P.done[S.ev.key] && S.ev.remain > 4000) return startGame(S.ev.key, S.ev.game, S.ev.theme, S.ev.seed, S.ev.remain, S.ev.start);
+  const d = myDuel(), side = d ? (d.a === P.name ? "a" : "b") : null;
+  if(d && !d.w && d.active && CHOOSE_PHASES.includes(S.phase) && !d.ch[side]) return showChoose(d);
+  if(d && !d.w && d.active && S.phase === "duel_play" && d.cur && !d.cur.closed && !P.done[d.cur.key] && d.cur.remain > 4000) return startGame(d.cur.key, d.cur.game, d.cur.theme, d.cur.seed, d.cur.remain, d.cur.start);
+  if(view === "choose" && !(d && d.active && CHOOSE_PHASES.includes(S.phase))) view = "";
+  if(practice || view === "practice-menu") return;
+  showWait();
+}
+function cheerHTML(d, title){
+  return `<h2>${title}</h2><p>Tape pour soutenir ton favori : ta ferveur fait monter sa flamme sur l'écran géant !</p>
+    <div class="cheers"><button class="cheer" data-s="a">${avSVG(S.roster[d.a] ? S.roster[d.a].av : {},{size:90})}<span>${esc(d.a)}</span><b>${d.wins[0]}</b></button>
+    <button class="cheer" data-s="b">${avSVG(S.roster[d.b] ? S.roster[d.b].av : {},{size:90})}<span>${esc(d.b)}</span><b>${d.wins[1]}</b></button></div>`;
+}
+function finalSpectator(){ const d = S.duels && S.duels[0]; return d ? cheerHTML(d, "🔥 GRANDE FINALE 🔥") : "<h2>Finale</h2>"; }
+const _showWait = showWait;
+showWait = function(){
+  const act = S.solo && S.duels ? S.duels.find(x => x.active) : null;
+  const watching = act && act.a !== P.name && act.b !== P.name && ["duel_intro","duel_play","duel_results","duel_win","final_intro"].includes(S.phase);
+  if(!watching) return _showWait();
+  const mine = (S.duels || []).find(x => x.a === P.name || x.b === P.name);
+  let extra = "";
+  if(mine && !mine.w) extra = `<p class="mine-next">⏳ Ton duel contre <b>${esc(mine.a === P.name ? mine.b : mine.a)}</b> arrive bientôt : prépare-toi !</p>`;
+  else if(mine && mine.w === P.name) extra = `<p class="mine-next">🏅 Tu es qualifié·e pour le tour suivant.</p>`;
+  const body = cheerHTML(act, S.final ? "🔥 GRANDE FINALE 🔥" : `⚔️ ${esc(S.round)} en direct`) + extra + (S.final ? "" : practiceBtn());
+  const sig = "watch" + S.phase + act.a + act.wins.join("") + (mine ? mine.w : "");
+  if(view === sig) return; view = sig;
+  $("pMain").innerHTML = `<div class="wait">${body}</div>`;
+  const pb = $("goPrac"); if(pb) pb.onclick = showPractice;
+  document.querySelectorAll(".cheer").forEach(b => b.onclick = () => { cheerN[b.dataset.s]++; b.classList.remove("pulse"); void b.offsetWidth; b.classList.add("pulse"); beep(500 + Math.random()*400, .05, "triangle", .05); });
+};
 
 /* ===================== DÉMARRAGE ===================== */
 document.addEventListener("click", () => { try{ AC = AC || new (window.AudioContext||window.webkitAudioContext)(); AC.resume(); }catch(e){} }, {once:true});
